@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Design tokens. One accent (primary); status colours are reserved for status and always
+   appear with a word. Dark mode has its own selected steps, not an automatic flip. */
+:root {
+  --bg: #f4f6fa;
+  --surface: rgb(255 255 255 / 0.5);
+  --surface-solid: #ffffff;
+  --glass-edge: rgb(255 255 255 / 1);
+  --glass-shadow: 0 1px 2px rgb(16 24 40 / 0.04), 0 8px 24px rgb(16 24 40 / 0.06);
+  --backdrop: radial-gradient(900px 600px at 12% -10%, rgb(36 83 214 / 0.30), transparent 60%),
+    radial-gradient(800px 600px at 100% 0%, rgb(124 92 255 / 0.24), transparent 60%),
+    radial-gradient(900px 700px at 60% 110%, rgb(14 165 233 / 0.20), transparent 60%);
+  --surface-2: #f6f7f8;
+  --surface-3: #eef0f2;
+  --ink: #111827;
+  --ink-2: #374151;
+  --ink-3: #6b7280;
+  --line: rgb(17 24 39 / 0.09);
+  --line-strong: #d1d5db;
+  --primary: #2453d6;
+  --primary-hover: #1d46b8;
+  --primary-fg: #2453d6;
+  --primary-soft: #eef2fc;
+  --on-primary: #ffffff;
+  --aging: #d92d20;
+  --watch: #b54708;
+  --ok: #067647;
+  --chart-1: #2453d6;
+  --chart-muted: #c4c9d1;
+  --chart-total: #6b7280;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0d10;
+  --surface: rgb(28 32 42 / 0.42);
+  --surface-solid: #14171c;
+  --glass-edge: rgb(255 255 255 / 0.12);
+  --glass-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.35);
+  --backdrop: radial-gradient(900px 600px at 12% -10%, rgb(59 99 230 / 0.40), transparent 60%),
+    radial-gradient(800px 600px at 100% 0%, rgb(124 92 255 / 0.30), transparent 60%),
+    radial-gradient(900px 700px at 60% 110%, rgb(14 165 233 / 0.20), transparent 60%);
+  --surface-2: #171a1f;
+  --surface-3: #1e2127;
+  --ink: #e7e9ed;
+  --ink-2: #b9bec7;
+  --ink-3: #8b929d;
+  --line: rgb(255 255 255 / 0.12);
+  --line-strong: #30343c;
+  --primary: #3b63e6;
+  --primary-hover: #4a70ec;
+  --primary-fg: #8ea8ff;
+  --primary-soft: #18213a;
+  --on-primary: #ffffff;
+  --aging: #f97066;
+  --watch: #f5a742;
+  --ok: #47cd89;
+  --chart-1: #6f8ffa;
+  --chart-muted: #454b55;
+  --chart-total: #8b929d;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-solid: var(--surface-solid);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-soft: var(--primary-soft);
+  --color-on-primary: var(--on-primary);
+  --color-aging: var(--aging);
+  --color-watch: var(--watch);
+  --color-ok: var(--ok);
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 20px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-lg: 16px;
+  --text-lg--line-height: 24px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background: var(--backdrop) fixed, var(--bg);
+  min-height: 100vh;
+}
+
+/* Frosted panels: translucent fill, backdrop blur, a hairline top highlight and soft depth. */
+.glass {
+  background: var(--surface);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: inset 0 1px 0 var(--glass-edge), var(--glass-shadow);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+  border-radius: 4px;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.link {
+  color: var(--primary-fg);
+}
+
+.link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.skeleton {
+  background: var(--surface-3);
+  border-radius: 4px;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% { opacity: 0.55; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+  * { transition: none !important; }
+}
+
+/* Data tables: 44px rows, quiet headers, right-aligned numbers via .r */
+table.dt {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+table.dt thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 36px;
+  padding: 0 12px;
+  background: var(--surface-solid);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+
+table.dt td {
+  height: 44px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+table.dt.compact td {
+  height: 36px;
+}
+
+table.dt th:first-child,
+table.dt td:first-child {
+  padding-left: 16px;
+}
+
+table.dt th:last-child,
+table.dt td:last-child {
+  padding-right: 16px;
+}
+
+table.dt .r {
+  text-align: right;
+}
+
+table.dt tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+table.dt tbody tr:hover td {
+  background: var(--surface-2);
+}
+
+input,
+select,
+textarea {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ink-3);
+}
+
+.field {
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 0 8px;
+  font-size: 13px;
+}
+
+.field:hover {
+  border-color: var(--line-strong);
+}
+
+.field:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+::selection {
+  background: var(--primary-soft);
+}
+
+/* SVG text and marks take theme colours through CSS, so they follow the theme switch. */
+svg text {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}

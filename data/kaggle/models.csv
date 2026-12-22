@@ -1,0 +1,1459 @@
+make_name,model_name,make_model,count,body,year_min,year_max,mean_price,mean_days_listed
+Ford,F-150,Ford F-150,49211,truck,1975,2020,31600.0,49.0
+Chevrolet,Silverado 1500,Chevrolet Silverado 1500,34847,truck,1999,2020,30665.0,45.4
+Ford,Escape,Ford Escape,29618,suv,2001,2020,16539.0,59.0
+Chevrolet,Equinox,Chevrolet Equinox,27884,suv,2005,2020,17689.0,56.8
+RAM,1500,RAM 1500,26005,truck,2011,2020,31785.0,44.3
+Toyota,Camry,Toyota Camry,25295,sedan,1986,2020,17005.0,46.8
+Nissan,Rogue,Nissan Rogue,25167,suv,2008,2020,17793.0,46.4
+Toyota,Corolla,Toyota Corolla,23803,sedan,1991,2021,14329.0,45.7
+Ford,Explorer,Ford Explorer,22883,suv,1991,2020,24531.0,55.3
+Jeep,Grand Cherokee,Jeep Grand Cherokee,22782,suv,1993,2020,25780.0,52.9
+Nissan,Altima,Nissan Altima,21632,sedan,1995,2020,15330.0,53.7
+Honda,Accord,Honda Accord,20988,sedan,1981,2020,17067.0,44.2
+Chevrolet,Malibu,Chevrolet Malibu,19265,sedan,1964,2020,15308.0,56.3
+Honda,CR-V,Honda CR-V,18801,suv,1997,2020,18271.0,49.6
+Ford,Fusion,Ford Fusion,18694,sedan,2006,2020,14712.0,62.8
+Toyota,RAV4,Toyota RAV4,18378,suv,1996,2020,20230.0,41.6
+Honda,Civic,Honda Civic,18046,sedan,1976,2020,15034.0,38.8
+Nissan,Sentra,Nissan Sentra,17455,sedan,1987,2020,12876.0,51.3
+Ford,Edge,Ford Edge,16634,suv,2007,2020,20708.0,67.8
+Dodge,Grand Caravan,Dodge Grand Caravan,16511,minivan,1994,2020,16010.0,70.0
+Hyundai,Elantra,Hyundai Elantra,14924,sedan,1997,2020,12876.0,54.5
+Jeep,Wrangler Unlimited,Jeep Wrangler Unlimited,14633,suv,2007,2021,34372.0,38.1
+Chevrolet,Cruze,Chevrolet Cruze,14568,sedan,2011,2019,12746.0,59.7
+Jeep,Cherokee,Jeep Cherokee,13234,suv,1977,2020,20025.0,54.0
+GMC,Sierra 1500,GMC Sierra 1500,13064,truck,1988,2020,34070.0,46.0
+Chevrolet,Traverse,Chevrolet Traverse,13025,suv,2009,2020,22360.0,56.2
+Toyota,Highlander,Toyota Highlander,12930,suv,2001,2020,26386.0,40.6
+GMC,Terrain,GMC Terrain,12329,suv,2010,2020,19596.0,52.8
+Volkswagen,Jetta,Volkswagen Jetta,11990,sedan,1981,2020,13121.0,52.1
+Hyundai,Sonata,Hyundai Sonata,11959,sedan,2000,2020,13395.0,57.0
+Jeep,Compass,Jeep Compass,11784,suv,2007,2020,18851.0,50.5
+GMC,Acadia,GMC Acadia,11775,suv,2007,2020,23183.0,55.6
+Toyota,Tacoma,Toyota Tacoma,11739,truck,1995,2020,29867.0,33.3
+Subaru,Outback,Subaru Outback,11321,wagon,2000,2020,21090.0,54.3
+Ford,Mustang,Ford Mustang,11167,coupe,1964,2020,25027.0,47.6
+Kia,Optima,Kia Optima,11092,sedan,2002,2020,15105.0,53.8
+Chevrolet,Tahoe,Chevrolet Tahoe,10993,suv,1995,2021,34288.0,49.4
+Ford,Focus,Ford Focus,10805,sedan,2000,2018,9947.0,67.0
+Kia,Sorento,Kia Sorento,10505,suv,2003,2020,17661.0,52.3
+BMW,3 Series,BMW 3 Series,10273,sedan,1979,2021,22633.0,71.9
+Kia,Soul,Kia Soul,10096,wagon,2010,2021,12947.0,59.0
+Honda,Pilot,Honda Pilot,9774,suv,2003,2021,22964.0,48.1
+Hyundai,Tucson,Hyundai Tucson,9743,suv,2005,2021,17475.0,46.7
+Dodge,Journey,Dodge Journey,9595,suv,2009,2020,15956.0,65.3
+Volkswagen,Passat,Volkswagen Passat,8962,sedan,1998,2020,13397.0,65.6
+Nissan,Pathfinder,Nissan Pathfinder,8893,suv,1992,2020,21116.0,51.0
+Mercedes-Benz,C-Class,Mercedes-Benz C-Class,8793,sedan,1995,2020,27112.0,62.5
+Ford,F-250 Super Duty,Ford F-250 Super Duty,8632,truck,1999,2020,34430.0,76.8
+Subaru,Forester,Subaru Forester,8622,suv,1999,2020,18227.0,53.7
+Honda,Odyssey,Honda Odyssey,8608,minivan,1995,2021,18418.0,59.2
+Buick,Encore,Buick Encore,8526,suv,2013,2020,17149.0,50.5
+Mazda,CX-5,Mazda CX-5,8500,suv,2013,2020,21281.0,40.9
+Chevrolet,Impala,Chevrolet Impala,8440,sedan,1959,2020,15125.0,73.7
+Dodge,Charger,Dodge Charger,8437,sedan,1966,2020,26218.0,43.8
+Dodge,Durango,Dodge Durango,7990,suv,1998,2020,26694.0,58.0
+Ford,Expedition,Ford Expedition,7896,suv,1997,2020,32912.0,63.3
+Nissan,Murano,Nissan Murano,7581,suv,2003,2020,20599.0,60.1
+Chrysler,Pacifica,Chrysler Pacifica,7461,minivan,2004,2020,24826.0,60.7
+Toyota,Sienna,Toyota Sienna,7272,minivan,1998,2020,19247.0,57.3
+Buick,Enclave,Buick Enclave,7254,suv,2008,2020,22707.0,64.3
+Kia,Sportage,Kia Sportage,7132,suv,1997,2021,16958.0,56.4
+Mercedes-Benz,E-Class,Mercedes-Benz E-Class,7088,sedan,1994,2020,31329.0,71.1
+Chevrolet,Camaro,Chevrolet Camaro,6986,coupe,1967,2020,26818.0,47.8
+Chevrolet,Suburban,Chevrolet Suburban,6959,suv,1950,2021,33757.0,59.0
+Toyota,4Runner,Toyota 4Runner,6869,suv,1988,2020,29229.0,40.6
+Dodge,Challenger,Dodge Challenger,6729,coupe,1970,2020,31194.0,41.0
+Chevrolet,Trax,Chevrolet Trax,6699,suv,2015,2021,15893.0,55.7
+BMW,5 Series,BMW 5 Series,6529,sedan,1977,2021,30254.0,75.0
+Toyota,Prius,Toyota Prius,6475,hatchback,2001,2021,12786.0,63.6
+Chrysler,300,Chrysler 300,6363,sedan,1960,2020,19902.0,61.1
+Nissan,Versa,Nissan Versa,6308,sedan,2007,2020,10701.0,62.7
+Toyota,Tundra,Toyota Tundra,6204,truck,2000,2020,31853.0,39.6
+Mazda,MAZDA3,Mazda MAZDA3,6187,sedan,2004,2020,13222.0,58.6
+Volkswagen,Tiguan,Volkswagen Tiguan,6136,suv,2009,2020,19427.0,45.2
+Lexus,RX 350,Lexus RX 350,6120,suv,2007,2017,27015.0,47.6
+Jeep,Renegade,Jeep Renegade,5879,suv,2015,2020,18010.0,62.6
+Chevrolet,Colorado,Chevrolet Colorado,5848,truck,2004,2021,26156.0,38.4
+BMW,X5,BMW X5,5682,suv,2000,2021,36147.0,78.9
+Kia,Forte,Kia Forte,5657,sedan,2010,2020,12649.0,56.1
+Cadillac,XT5,Cadillac XT5,5626,suv,2017,2020,30965.0,48.5
+Acura,MDX,Acura MDX,5618,suv,2001,2020,26809.0,58.5
+Hyundai,Santa Fe,Hyundai Santa Fe,5510,suv,2001,2020,17864.0,56.9
+Ford,Fusion Hybrid,Ford Fusion Hybrid,5452,sedan,2010,2020,16630.0,59.9
+Nissan,Maxima,Nissan Maxima,5418,sedan,1987,2020,19346.0,53.4
+Subaru,Impreza,Subaru Impreza,5238,hatchback,1993,2020,15319.0,56.8
+Chevrolet,Silverado 2500HD,Chevrolet Silverado 2500HD,5152,truck,1999,2020,33008.0,59.2
+GMC,Yukon,GMC Yukon,4990,suv,1993,2020,33878.0,55.5
+Hyundai,Santa Fe Sport,Hyundai Santa Fe Sport,4930,suv,2013,2018,17183.0,59.3
+BMW,X3,BMW X3,4850,suv,2004,2021,29092.0,59.0
+Chrysler,Town & Country,Chrysler Town & Country,4834,minivan,1947,2016,9977.0,74.5
+Ford,Fiesta,Ford Fiesta,4787,sedan,2011,2019,10502.0,59.3
+INFINITI,QX60,INFINITI QX60,4589,suv,2014,2020,30228.0,54.5
+Nissan,Rogue Sport,Nissan Rogue Sport,4574,suv,2017,2020,19055.0,43.6
+Acura,RDX,Acura RDX,4449,suv,2007,2021,25884.0,57.9
+Ford,F-350 Super Duty,Ford F-350 Super Duty,4315,truck,1999,2020,35799.0,84.2
+Audi,Q5,Audi Q5,4312,suv,2009,2020,28965.0,47.3
+Jeep,Patriot,Jeep Patriot,4277,suv,2007,2017,11953.0,61.1
+Lexus,ES 350,Lexus ES 350,4264,sedan,2007,2018,22919.0,41.8
+GMC,Yukon XL,GMC Yukon XL,4226,suv,2000,2020,36836.0,55.7
+Ford,Taurus,Ford Taurus,4217,sedan,1993,2019,13939.0,82.3
+RAM,2500,RAM 2500,4167,truck,2011,2020,40434.0,47.2
+INFINITI,Q50,INFINITI Q50,4122,sedan,2014,2020,26164.0,52.7
+Nissan,Frontier,Nissan Frontier,4040,truck,1998,2020,20740.0,39.5
+Mercedes-Benz,GLC-Class,Mercedes-Benz GLC-Class,3913,suv,2016,2020,38428.0,60.9
+Subaru,Legacy,Subaru Legacy,3864,sedan,1991,2020,15929.0,61.1
+Honda,HR-V,Honda HR-V,3843,suv,2016,2020,19038.0,40.1
+Nissan,Armada,Nissan Armada,3828,suv,2004,2020,31881.0,45.2
+Chevrolet,Corvette,Chevrolet Corvette,3812,coupe,1954,2020,39450.0,82.3
+Ford,Flex,Ford Flex,3768,suv,2009,2019,20192.0,74.8
+Audi,A4,Audi A4,3767,sedan,1998,2020,21613.0,51.6
+Chrysler,200,Chrysler 200,3666,sedan,2011,2017,10599.0,74.8
+Jeep,Wrangler,Jeep Wrangler,3628,suv,1987,2020,22102.0,41.0
+Subaru,Crosstrek,Subaru Crosstrek,3581,suv,2016,2021,22089.0,40.6
+Mercedes-Benz,GLE-Class,Mercedes-Benz GLE-Class,3525,suv,2016,2021,42865.0,46.7
+Mitsubishi,Outlander,Mitsubishi Outlander,3260,suv,2003,2020,17687.0,56.7
+Hyundai,Accent,Hyundai Accent,3255,sedan,1997,2020,10394.0,68.7
+Honda,Fit,Honda Fit,3194,hatchback,2007,2020,12452.0,52.1
+Chevrolet,Express,Chevrolet Express,3149,van,1996,2020,20329.0,97.8
+MINI,Cooper,MINI Cooper,3148,hatchback,2002,2021,15776.0,67.2
+Lincoln,MKX,Lincoln MKX,3102,suv,2007,2018,23766.0,57.9
+Cadillac,Escalade,Cadillac Escalade,3062,suv,1999,2020,41950.0,67.8
+Nissan,Titan,Nissan Titan,3060,truck,2004,2020,29834.0,49.5
+Mazda,MAZDA6,Mazda MAZDA6,3046,sedan,2003,2020,15277.0,56.2
+Lincoln,MKZ,Lincoln MKZ,3026,sedan,2007,2020,21176.0,67.0
+Lincoln,MKC,Lincoln MKC,2978,suv,2015,2019,24255.0,57.2
+Honda,Civic Coupe,Honda Civic Coupe,2962,coupe,1993,2019,13171.0,48.7
+Buick,Envision,Buick Envision,2912,suv,2016,2020,23964.0,67.3
+Acura,TLX,Acura TLX,2878,sedan,2015,2020,25344.0,64.2
+Buick,LaCrosse,Buick LaCrosse,2850,sedan,2005,2019,15577.0,74.9
+Mazda,CX-9,Mazda CX-9,2830,suv,2007,2020,22591.0,49.6
+Ford,Transit Passenger,Ford Transit Passenger,2726,van,2015,2020,27259.0,78.8
+Volkswagen,Atlas,Volkswagen Atlas,2671,suv,2018,2021,31827.0,35.1
+Ford,EcoSport,Ford EcoSport,2610,suv,2018,2020,17958.0,85.5
+BMW,X1,BMW X1,2608,suv,2013,2021,27001.0,57.3
+BMW,4 Series,BMW 4 Series,2574,sedan,2014,2020,31027.0,56.5
+Volvo,XC90,Volvo XC90,2562,suv,2003,2021,33554.0,68.4
+Cadillac,SRX,Cadillac SRX,2559,suv,2004,2016,15809.0,60.7
+Audi,Q7,Audi Q7,2553,suv,2007,2020,36159.0,50.1
+Cadillac,CTS,Cadillac CTS,2528,sedan,2003,2019,19383.0,66.6
+Mercedes-Benz,GLA-Class,Mercedes-Benz GLA-Class,2523,suv,2015,2021,28723.0,57.9
+GMC,Sierra 2500HD,GMC Sierra 2500HD,2511,truck,2001,2020,39902.0,55.0
+Mitsubishi,Outlander Sport,Mitsubishi Outlander Sport,2502,suv,2011,2020,15045.0,73.2
+Ford,Ranger,Ford Ranger,2469,truck,1988,2020,19975.0,56.7
+Volvo,XC60,Volvo XC60,2391,suv,2010,2021,26882.0,61.9
+Porsche,911,Porsche 911,2295,coupe,1965,2020,102120.0,102.9
+INFINITI,QX80,INFINITI QX80,2289,suv,2014,2020,44203.0,53.1
+Chevrolet,Express Cargo,Chevrolet Express Cargo,2222,van,1999,2020,17939.0,91.0
+Mercedes-Benz,S-Class,Mercedes-Benz S-Class,2216,sedan,1994,2020,48983.0,84.9
+Chevrolet,Sonic,Chevrolet Sonic,2214,sedan,2012,2020,9465.0,63.7
+Land Rover,Range Rover Sport,Land Rover Range Rover Sport,2211,suv,2006,2020,45808.0,56.7
+Cadillac,ATS,Cadillac ATS,2208,sedan,2013,2018,20553.0,49.7
+Dodge,RAM 1500,Dodge RAM 1500,2180,truck,1994,2010,10513.0,72.9
+Ford,Transit Cargo,Ford Transit Cargo,2142,van,1989,2020,24723.0,54.9
+Toyota,Avalon,Toyota Avalon,2131,sedan,1995,2020,16471.0,55.4
+Chevrolet,Volt,Chevrolet Volt,2041,hatchback,2011,2019,16204.0,59.3
+Jeep,Liberty,Jeep Liberty,2012,suv,2002,2012,7588.0,65.8
+Lexus,NX 200t,Lexus NX 200t,2000,suv,2015,2017,28050.0,37.9
+Audi,A6,Audi A6,1997,sedan,1998,2020,26756.0,56.3
+Mercedes-Benz,CLA-Class,Mercedes-Benz CLA-Class,1992,sedan,2014,2021,26575.0,48.3
+Ford,E-Series,Ford E-Series,1991,van,1984,2014,11683.0,116.6
+Volvo,S60,Volvo S60,1976,sedan,2001,2020,20897.0,76.7
+Kia,Sedona,Kia Sedona,1972,minivan,2002,2021,16421.0,60.8
+Dodge,Dart,Dodge Dart,1955,sedan,1962,2016,9508.0,64.9
+Audi,A3,Audi A3,1907,sedan,2006,2020,20324.0,44.7
+BMW,7 Series,BMW 7 Series,1872,sedan,1983,2021,42336.0,86.2
+Honda,Civic Hatchback,Honda Civic Hatchback,1851,hatchback,2017,2020,20716.0,35.4
+Cadillac,XTS,Cadillac XTS,1843,sedan,2013,2019,23135.0,56.2
+Lexus,IS,Lexus IS,1819,sedan,2001,2020,27906.0,36.3
+MINI,Countryman,MINI Countryman,1803,suv,2011,2020,19574.0,66.3
+Volkswagen,Beetle,Volkswagen Beetle,1797,hatchback,1957,2019,13358.0,68.1
+GMC,Canyon,GMC Canyon,1783,truck,2004,2021,28202.0,43.5
+Ford,Transit Connect,Ford Transit Connect,1780,van,2010,2020,15306.0,67.0
+Mercedes-Benz,GLS-Class,Mercedes-Benz GLS-Class,1774,suv,2017,2020,53453.0,59.8
+Land Rover,Range Rover,Land Rover Range Rover,1767,suv,1982,2020,57993.0,76.1
+Toyota,C-HR,Toyota C-HR,1753,suv,2018,2020,20107.0,39.6
+Lexus,GX,Lexus GX,1725,suv,2010,2020,39072.0,38.3
+INFINITI,QX50,INFINITI QX50,1711,suv,2014,2020,27138.0,57.3
+Porsche,Cayenne,Porsche Cayenne,1688,suv,2003,2020,48118.0,79.7
+Cadillac,Escalade ESV,Cadillac Escalade ESV,1681,suv,2003,2020,45141.0,63.6
+Land Rover,Discovery Sport,Land Rover Discovery Sport,1654,suv,2015,2020,33341.0,82.6
+Nissan,Kicks,Nissan Kicks,1622,suv,2018,2020,17825.0,63.8
+Porsche,Macan,Porsche Macan,1611,suv,2015,2020,48049.0,61.4
+Jaguar,F-PACE,Jaguar F-PACE,1581,suv,2017,2020,40899.0,65.2
+Kia,Rio,Kia Rio,1575,sedan,2001,2020,10345.0,66.4
+Land Rover,Range Rover Evoque,Land Rover Range Rover Evoque,1565,suv,2012,2020,33664.0,57.4
+Chevrolet,Bolt EV,Chevrolet Bolt EV,1562,hatchback,2017,2020,19803.0,44.4
+Lincoln,Navigator,Lincoln Navigator,1559,suv,1998,2020,40137.0,66.0
+Audi,Q3,Audi Q3,1536,suv,2015,2020,27471.0,42.3
+Honda,Accord Coupe,Honda Accord Coupe,1504,coupe,1994,2017,12970.0,50.8
+Mercedes-Benz,M-Class,Mercedes-Benz M-Class,1479,suv,1998,2015,15573.0,77.2
+Chevrolet,Spark,Chevrolet Spark,1459,hatchback,2013,2020,9804.0,56.9
+Toyota,Camry Hybrid,Toyota Camry Hybrid,1433,sedan,2007,2020,16260.0,59.1
+Chevrolet,Silverado 3500HD,Chevrolet Silverado 3500HD,1429,truck,2007,2020,40314.0,86.8
+Volkswagen,GTI,Volkswagen GTI,1420,hatchback,2001,2020,16715.0,43.3
+Hyundai,Kona,Hyundai Kona,1370,suv,2018,2021,18716.0,53.8
+Buick,Regal,Buick Regal,1369,sedan,1984,2017,14606.0,57.4
+Nissan,Juke,Nissan Juke,1361,suv,2011,2017,11162.0,61.5
+Chevrolet,Blazer,Chevrolet Blazer,1349,suv,1969,2020,30395.0,77.2
+Hyundai,Veloster,Hyundai Veloster,1338,coupe,2012,2020,11949.0,65.7
+Nissan,Versa Note,Nissan Versa Note,1324,hatchback,2014,2019,10144.0,70.2
+Toyota,Sequoia,Toyota Sequoia,1321,suv,2001,2020,24840.0,62.3
+RAM,3500,RAM 3500,1317,truck,2011,2020,42532.0,60.1
+Jeep,Gladiator,Jeep Gladiator,1311,truck,2020,2021,50024.0,61.7
+INFINITI,QX30,INFINITI QX30,1308,suv,2017,2019,22968.0,50.9
+Kia,Niro,Kia Niro,1290,suv,2017,2020,18497.0,56.3
+Dodge,RAM 2500,Dodge RAM 2500,1286,truck,1994,2010,16890.0,95.6
+Lexus,RX,Lexus RX,1283,suv,2018,2020,43105.0,39.2
+Nissan,LEAF,Nissan LEAF,1275,hatchback,2011,2020,12898.0,73.5
+Mazda,CX-3,Mazda CX-3,1271,suv,2016,2020,18470.0,59.4
+Subaru,WRX,Subaru WRX,1271,sedan,2015,2020,24832.0,35.2
+Acura,ILX,Acura ILX,1265,sedan,2013,2020,18740.0,61.0
+Hyundai,Elantra GT,Hyundai Elantra GT,1259,hatchback,2013,2020,13220.0,63.0
+Lexus,GS 350,Lexus GS 350,1242,sedan,2007,2020,25693.0,58.5
+Toyota,RAV4 Hybrid,Toyota RAV4 Hybrid,1238,suv,2016,2020,26263.0,35.4
+Lexus,IS 250,Lexus IS 250,1213,sedan,2006,2015,15936.0,54.5
+Honda,Ridgeline,Honda Ridgeline,1212,truck,2006,2020,24392.0,43.5
+Buick,Verano,Buick Verano,1190,sedan,2012,2017,12164.0,64.6
+BMW,i3,BMW i3,1187,wagon,2014,2020,19872.0,72.8
+Mercedes-Benz,SL-Class,Mercedes-Benz SL-Class,1172,convertible,1955,2020,37164.0,127.3
+Acura,TL,Acura TL,1160,sedan,1996,2014,9934.0,59.5
+Mercedes-Benz,GL-Class,Mercedes-Benz GL-Class,1154,suv,2007,2016,20925.0,81.3
+Mitsubishi,Eclipse Cross,Mitsubishi Eclipse Cross,1098,suv,2018,2020,17694.0,62.7
+Tesla,Model S,Tesla Model S,1095,sedan,2012,2020,48714.0,65.8
+Dodge,Avenger,Dodge Avenger,1077,sedan,2000,2014,7045.0,65.3
+Chevrolet,Avalanche,Chevrolet Avalanche,1072,truck,2002,2013,13615.0,70.1
+Ford,Fusion Energi,Ford Fusion Energi,1064,sedan,2013,2020,17832.0,60.4
+Maserati,Ghibli,Maserati Ghibli,1061,sedan,2014,2020,38491.0,62.7
+Lincoln,Continental,Lincoln Continental,1057,sedan,1942,2020,31572.0,82.5
+Cadillac,XT4,Cadillac XT4,1047,suv,2019,2020,37527.0,66.6
+Volkswagen,Golf,Volkswagen Golf,1041,hatchback,1997,2020,13956.0,58.7
+Chevrolet,Trailblazer,Chevrolet Trailblazer,992,suv,2002,2021,6254.0,80.0
+Toyota,Yaris,Toyota Yaris,987,hatchback,2007,2020,9662.0,64.4
+Subaru,XV Crosstrek,Subaru XV Crosstrek,985,suv,2013,2015,14074.0,48.2
+Honda,Accord Hybrid,Honda Accord Hybrid,981,sedan,2005,2020,21424.0,46.4
+INFINITI,G37,INFINITI G37,979,sedan,2008,2013,12460.0,47.4
+Porsche,Panamera,Porsche Panamera,966,sedan,2010,2020,66556.0,75.9
+Alfa Romeo,Giulia,Alfa Romeo Giulia,946,sedan,1970,2020,29741.0,59.7
+INFINITI,Q60,INFINITI Q60,943,coupe,2014,2020,32956.0,40.7
+Chevrolet,Cruze Limited,Chevrolet Cruze Limited,933,sedan,2016,2016,10681.0,67.2
+Ford,C-Max Hybrid,Ford C-Max Hybrid,931,wagon,2013,2018,12636.0,67.4
+BMW,2 Series,BMW 2 Series,900,coupe,2014,2021,34202.0,70.0
+FIAT,500,FIAT 500,899,hatchback,1972,2019,8457.0,86.4
+Genesis,G80,Genesis G80,894,sedan,2017,2020,30793.0,57.1
+Jaguar,XE,Jaguar XE,881,sedan,2017,2020,28322.0,104.7
+GMC,Savana Cargo,GMC Savana Cargo,872,van,1996,2020,22671.0,77.7
+Lexus,CT Hybrid,Lexus CT Hybrid,870,wagon,2011,2017,16665.0,65.8
+Hyundai,Genesis,Hyundai Genesis,860,sedan,2009,2016,16113.0,73.3
+Hyundai,Sonata Hybrid,Hyundai Sonata Hybrid,851,sedan,2011,2019,12950.0,56.3
+Toyota,Venza,Toyota Venza,845,suv,2009,2015,12793.0,56.5
+Audi,A5,Audi A5,839,coupe,2008,2020,25043.0,49.4
+Toyota,Prius v,Toyota Prius v,836,wagon,2012,2017,14123.0,67.1
+BMW,X2,BMW X2,835,suv,2018,2021,37090.0,122.3
+MINI,Cooper Clubman,MINI Cooper Clubman,835,wagon,2008,2020,18536.0,80.7
+Nissan,Xterra,Nissan Xterra,827,suv,2000,2015,8988.0,76.6
+Alfa Romeo,Stelvio,Alfa Romeo Stelvio,822,suv,2018,2020,32545.0,60.4
+Subaru,Ascent,Subaru Ascent,822,suv,2019,2021,35262.0,57.3
+Cadillac,CT6,Cadillac CT6,821,sedan,2016,2020,37808.0,84.8
+Ford,F-350 Super Duty Chassis,Ford F-350 Super Duty Chassis,817,truck,2004,2020,29523.0,114.6
+Lexus,NX,Lexus NX,816,suv,2018,2020,34584.0,32.0
+GMC,Sierra 3500HD,GMC Sierra 3500HD,816,truck,2007,2020,47109.0,55.9
+Toyota,Prius Prime,Toyota Prius Prime,807,hatchback,2017,2020,23262.0,68.0
+Lincoln,MKT,Lincoln MKT,775,suv,2010,2019,24572.0,72.7
+Chevrolet,Cobalt,Chevrolet Cobalt,773,sedan,2005,2010,4494.0,73.9
+Mercedes-Benz,GLK-Class,Mercedes-Benz GLK-Class,773,suv,2010,2015,15575.0,52.0
+Scion,tC,Scion tC,760,coupe,2005,2016,8335.0,56.7
+Toyota,Prius c,Toyota Prius c,760,hatchback,2012,2019,11918.0,53.4
+Lincoln,MKZ Hybrid,Lincoln MKZ Hybrid,746,sedan,2011,2020,20209.0,56.8
+RAM,ProMaster,RAM ProMaster,743,van,2014,2020,24878.0,73.1
+Acura,TSX,Acura TSX,741,sedan,2004,2014,9965.0,56.9
+Dodge,Dakota,Dodge Dakota,740,truck,1989,2010,7142.0,77.3
+Ford,C-Max Energi,Ford C-Max Energi,739,wagon,2013,2017,13973.0,73.2
+Pontiac,G6,Pontiac G6,732,sedan,2005,2010,5015.0,101.0
+Lexus,LS 460,Lexus LS 460,724,sedan,2007,2017,23931.0,72.6
+Volkswagen,CC,Volkswagen CC,718,sedan,2009,2017,10492.0,70.5
+Volvo,S90,Volvo S90,705,sedan,1998,2020,31341.0,63.7
+Mazda,MX-5 Miata,Mazda MX-5 Miata,693,convertible,1990,2020,18172.0,39.8
+Chevrolet,Impala Limited,Chevrolet Impala Limited,691,sedan,2014,2016,9887.0,93.8
+Nissan,Quest,Nissan Quest,688,minivan,1994,2017,9606.0,84.4
+Toyota,Highlander Hybrid,Toyota Highlander Hybrid,687,suv,2006,2020,25793.0,52.7
+Buick,Lucerne,Buick Lucerne,682,sedan,2006,2011,6712.0,84.5
+BMW,6 Series,BMW 6 Series,677,sedan,1981,2019,32363.0,87.3
+Mitsubishi,Mirage,Mitsubishi Mirage,677,hatchback,1998,2020,9339.0,82.8
+Chrysler,PT Cruiser,Chrysler PT Cruiser,677,wagon,2001,2010,4055.0,89.7
+Kia,Cadenza,Kia Cadenza,666,sedan,2014,2020,19441.0,64.6
+Chevrolet,HHR,Chevrolet HHR,665,wagon,2006,2011,5323.0,86.8
+Jaguar,XF,Jaguar XF,663,sedan,2009,2020,25352.0,99.4
+Toyota,FJ Cruiser,Toyota FJ Cruiser,660,suv,2007,2014,20969.0,57.2
+Mercedes-Benz,CLS-Class,Mercedes-Benz CLS-Class,655,sedan,2006,2020,38030.0,72.1
+Land Rover,Discovery,Land Rover Discovery,654,suv,1997,2020,44651.0,68.8
+Tesla,Model 3,Tesla Model 3,640,sedan,2017,2020,44003.0,37.8
+Toyota,Yaris iA,Toyota Yaris iA,614,sedan,2017,2018,13006.0,38.2
+Scion,xB,Scion xB,611,wagon,2004,2015,7556.0,74.3
+Chevrolet,Captiva Sport,Chevrolet Captiva Sport,609,suv,2012,2015,8994.0,63.6
+Volkswagen,Jetta SportWagen,Volkswagen Jetta SportWagen,606,wagon,2009,2014,10420.0,122.1
+INFINITI,QX56,INFINITI QX56,602,suv,2004,2013,16612.0,71.6
+Jaguar,XJ-Series,Jaguar XJ-Series,601,sedan,1977,2019,26041.0,119.6
+Lexus,RX Hybrid,Lexus RX Hybrid,601,suv,2010,2020,31789.0,39.7
+Ford,F-450 Super Duty,Ford F-450 Super Duty,600,truck,1995,2020,32609.0,154.4
+Land Rover,Range Rover Velar,Land Rover Range Rover Velar,598,suv,2018,2020,54549.0,69.4
+Mitsubishi,Lancer,Mitsubishi Lancer,575,sedan,2002,2017,9839.0,84.4
+Mercedes-Benz,G-Class,Mercedes-Benz G-Class,571,suv,1991,2020,118258.0,90.6
+Mercedes-Benz,A-Class,Mercedes-Benz A-Class,570,sedan,2019,2020,33401.0,81.7
+Lincoln,MKS,Lincoln MKS,560,sedan,2009,2016,12761.0,84.7
+Audi,A5 Sportback,Audi A5 Sportback,553,sedan,2018,2020,36600.0,35.7
+Audi,A8,Audi A8,547,sedan,1997,2020,34639.0,81.3
+Audi,A7,Audi A7,546,sedan,2012,2020,37623.0,54.6
+Subaru,WRX STI,Subaru WRX STI,546,sedan,2015,2020,32575.0,37.6
+BMW,X6,BMW X6,542,suv,2008,2021,39524.0,58.3
+RAM,ProMaster City,RAM ProMaster City,540,van,2015,2020,15938.0,69.4
+Kia,Forte5,Kia Forte5,532,hatchback,2011,2018,11984.0,65.5
+Nissan,NV200,Nissan NV200,529,van,2013,2020,15534.0,54.9
+BMW,M3,BMW M3,526,sedan,1988,2018,39812.0,73.6
+Lincoln,Town Car,Lincoln Town Car,524,sedan,1979,2011,7497.0,125.2
+Dodge,Caliber,Dodge Caliber,517,hatchback,2007,2012,5272.0,77.4
+Lexus,ES,Lexus ES,517,sedan,2016,2020,39849.0,39.9
+Volkswagen,Golf Alltrack,Volkswagen Golf Alltrack,517,wagon,2017,2019,21770.0,60.2
+Chrysler,Sebring,Chrysler Sebring,512,sedan,1996,2010,4530.0,113.8
+Mitsubishi,Mirage G4,Mitsubishi Mirage G4,507,sedan,2017,2020,11125.0,106.2
+Volkswagen,Touareg,Volkswagen Touareg,505,suv,2004,2017,16579.0,97.4
+Volkswagen,Golf SportWagen,Volkswagen Golf SportWagen,502,wagon,2015,2019,17523.0,71.5
+Nissan,370Z,Nissan 370Z,502,coupe,2009,2020,24937.0,48.7
+Nissan,Rogue Select,Nissan Rogue Select,501,suv,2014,2015,10462.0,58.4
+Dodge,RAM 3500,Dodge RAM 3500,500,truck,1994,2010,20469.0,86.0
+Jaguar,F-TYPE,Jaguar F-TYPE,500,convertible,2014,2021,51441.0,62.9
+Lexus,RX 330,Lexus RX 330,491,suv,2004,2006,7903.0,70.0
+smart,fortwo,smart fortwo,483,hatchback,2005,2017,8329.0,76.3
+Dodge,Nitro,Dodge Nitro,478,suv,2007,2011,7488.0,79.5
+Ford,Explorer Sport Trac,Ford Explorer Sport Trac,476,truck,2001,2010,8876.0,75.1
+Lincoln,Nautilus,Lincoln Nautilus,475,suv,2019,2020,42239.0,87.0
+Lexus,ES 300h,Lexus ES 300h,475,sedan,2013,2018,23783.0,49.6
+Kia,Optima Hybrid,Kia Optima Hybrid,474,sedan,2011,2020,13611.0,52.9
+GMC,Envoy,GMC Envoy,474,suv,1999,2009,5571.0,75.1
+Ford,Thunderbird,Ford Thunderbird,472,convertible,1955,2005,19251.0,149.5
+Audi,S4,Audi S4,469,sedan,2000,2020,31937.0,51.1
+Mazda,MAZDA5,Mazda MAZDA5,460,minivan,2006,2015,7276.0,77.0
+Toyota,Matrix,Toyota Matrix,452,hatchback,2003,2013,6493.0,75.1
+Saturn,VUE,Saturn VUE,452,suv,2002,2010,4916.0,83.8
+Mercedes-Benz,Sprinter,Mercedes-Benz Sprinter,451,van,2010,2020,43966.0,117.6
+Ford,F-550 Super Duty Chassis,Ford F-550 Super Duty Chassis,447,truck,2001,2020,35761.0,76.8
+Audi,S5,Audi S5,446,coupe,2008,2020,33470.0,44.4
+FIAT,500e,FIAT 500e,441,hatchback,2013,2018,8451.0,78.2
+Cadillac,DTS,Cadillac DTS,439,sedan,2006,2011,8301.0,96.7
+Honda,Element,Honda Element,436,suv,2003,2011,7686.0,64.9
+Subaru,Impreza WRX,Subaru Impreza WRX,435,sedan,2002,2014,14975.0,69.4
+Audi,SQ5,Audi SQ5,434,suv,2014,2020,42701.0,42.8
+BMW,X4,BMW X4,430,suv,2015,2021,37670.0,55.2
+Hyundai,Veloster Turbo,Hyundai Veloster Turbo,426,coupe,2013,2020,13292.0,47.2
+INFINITI,G35,INFINITI G35,425,sedan,2003,2008,7439.0,69.2
+Toyota,Avalon Hybrid,Toyota Avalon Hybrid,420,sedan,2013,2020,21330.0,48.4
+Toyota,Corolla iM,Toyota Corolla iM,419,hatchback,2017,2018,15757.0,44.9
+BMW,M4,BMW M4,417,coupe,2015,2020,56367.0,52.2
+Honda,Insight,Honda Insight,409,sedan,2000,2021,15735.0,53.8
+Mercury,Grand Marquis,Mercury Grand Marquis,406,sedan,1984,2011,5515.0,117.3
+Jeep,Commander,Jeep Commander,394,suv,2006,2010,7447.0,66.4
+Hummer,H3,Hummer H3,392,suv,2006,2010,11224.0,73.7
+INFINITI,QX70,INFINITI QX70,391,suv,2014,2017,28001.0,82.0
+Pontiac,Grand Prix,Pontiac Grand Prix,388,sedan,1962,2008,5245.0,103.6
+FIAT,500X,FIAT 500X,386,suv,2016,2020,14940.0,69.8
+Mercedes-Benz,Sprinter Cargo,Mercedes-Benz Sprinter Cargo,384,van,2011,2019,41039.0,98.8
+BMW,X7,BMW X7,382,suv,2019,2021,77389.0,129.8
+Maserati,Levante,Maserati Levante,382,suv,2017,2020,55498.0,63.4
+Mazda,CX-7,Mazda CX-7,375,suv,2007,2012,6961.0,79.5
+Toyota,Camry Solara,Toyota Camry Solara,372,convertible,1999,2008,6199.0,88.2
+Pontiac,Vibe,Pontiac Vibe,369,hatchback,2003,2010,5213.0,78.3
+Volvo,XC70,Volvo XC70,367,wagon,2003,2016,11843.0,68.2
+Volvo,V60,Volvo V60,363,wagon,2015,2020,26859.0,103.6
+Buick,LeSabre,Buick LeSabre,362,sedan,1961,2005,4201.0,83.4
+Hyundai,Ioniq Hybrid,Hyundai Ioniq Hybrid,361,hatchback,2017,2020,18263.0,53.5
+Nissan,Altima Coupe,Nissan Altima Coupe,354,coupe,2008,2013,7307.0,66.0
+Porsche,Boxster,Porsche Boxster,354,convertible,1997,2016,24689.0,69.5
+Kia,Stinger,Kia Stinger,353,sedan,2018,2020,32807.0,31.8
+Hyundai,Azera,Hyundai Azera,346,sedan,2006,2017,13082.0,57.7
+RAM,3500 Chassis,RAM 3500 Chassis,345,truck,2011,2020,36167.0,105.2
+Lexus,IS 350,Lexus IS 350,341,sedan,2006,2018,25079.0,60.5
+Volvo,XC40,Volvo XC40,335,suv,2019,2021,37882.0,69.1
+Honda,Passport,Honda Passport,333,suv,1997,2020,33419.0,67.6
+Hummer,H2,Hummer H2,333,suv,2003,2009,20638.0,98.8
+INFINITI,FX35,INFINITI FX35,332,suv,2003,2012,10786.0,85.7
+BMW,Z4,BMW Z4,329,convertible,2003,2020,22403.0,65.8
+Tesla,Model X,Tesla Model X,329,suv,2016,2020,71309.0,54.3
+Maserati,Quattroporte,Maserati Quattroporte,328,sedan,2005,2019,41254.0,95.2
+Cadillac,DeVille,Cadillac DeVille,327,sedan,1953,2005,7288.0,120.9
+Maserati,GranTurismo,Maserati GranTurismo,326,coupe,2008,2019,59276.0,104.4
+Chevrolet,Aveo,Chevrolet Aveo,317,hatchback,2004,2011,4401.0,83.9
+Volkswagen,e-Golf,Volkswagen e-Golf,315,hatchback,2015,2019,16051.0,56.8
+Mercedes-Benz,S-Class Coupe,Mercedes-Benz S-Class Coupe,312,coupe,2015,2019,87860.0,94.4
+Hyundai,Genesis Coupe,Hyundai Genesis Coupe,305,coupe,2010,2016,13464.0,46.0
+INFINITI,JX35,INFINITI JX35,301,suv,2013,2013,14861.0,52.2
+Mercedes-Benz,CLK-Class,Mercedes-Benz CLK-Class,296,convertible,1998,2009,9620.0,126.8
+Ford,Mustang Shelby GT350,Ford Mustang Shelby GT350,296,coupe,2016,2020,55860.0,34.7
+GMC,Savana,GMC Savana,294,van,1997,2020,17983.0,102.1
+Cadillac,ATS Coupe,Cadillac ATS Coupe,288,coupe,2015,2019,24914.0,61.9
+Toyota,Corolla Hatchback,Toyota Corolla Hatchback,286,hatchback,2019,2020,19774.0,44.1
+Honda,Crosstour,Honda Crosstour,286,suv,2012,2015,13066.0,50.9
+Honda,Civic Hybrid,Honda Civic Hybrid,286,other,2003,2015,6583.0,55.8
+Mercury,Mariner,Mercury Mariner,285,suv,2005,2011,6122.0,81.5
+Genesis,G70,Genesis G70,283,sedan,2019,2020,36842.0,76.7
+Mercedes-Benz,AMG GT,Mercedes-Benz AMG GT,281,coupe,2016,2020,112766.0,99.5
+Mercedes-Benz,GLB-Class,Mercedes-Benz GLB-Class,276,suv,2020,2020,42975.0,86.2
+Lexus,GX 470,Lexus GX 470,275,suv,2003,2009,11584.0,83.7
+Audi,A4 Allroad,Audi A4 Allroad,273,wagon,2013,2020,26941.0,69.8
+Genesis,G90,Genesis G90,273,sedan,2017,2020,40810.0,70.6
+Volkswagen,Routan,Volkswagen Routan,269,minivan,2009,2014,7069.0,66.8
+BMW,1 Series,BMW 1 Series,269,convertible,2008,2013,11876.0,83.9
+Nissan,NV Cargo,Nissan NV Cargo,267,van,2012,2020,19398.0,75.4
+Lexus,LX 570,Lexus LX 570,267,suv,2008,2019,52661.0,60.6
+Scion,FR-S,Scion FR-S,266,coupe,2013,2016,16270.0,32.1
+FIAT,500L,FIAT 500L,266,hatchback,2014,2020,10371.0,80.5
+Honda,Clarity Hybrid Plug-In ,Honda Clarity Hybrid Plug-In,265,sedan,2018,2020,23561.0,61.5
+Kia,Forte Koup,Kia Forte Koup,265,coupe,2010,2016,9771.0,86.6
+Land Rover,LR4,Land Rover LR4,263,suv,2010,2016,24190.0,70.7
+Ford,Mustang Shelby GT500,Ford Mustang Shelby GT500,262,coupe,1969,2020,50850.0,78.6
+Mercedes-Benz,SLK-Class,Mercedes-Benz SLK-Class,262,convertible,1998,2016,16147.0,55.3
+Jaguar,E-PACE,Jaguar E-PACE,259,suv,2018,2020,40344.0,166.8
+BMW,M5,BMW M5,259,sedan,1988,2020,58294.0,83.0
+Mercury,Milan,Mercury Milan,259,sedan,2006,2011,5888.0,95.1
+Lexus,ES 330,Lexus ES 330,259,sedan,2004,2006,6735.0,66.8
+Cadillac,XT6,Cadillac XT6,258,suv,2020,2020,54310.0,87.0
+Volvo,S80,Volvo S80,255,sedan,2000,2016,8006.0,85.4
+Lexus,RC 350,Lexus RC 350,255,coupe,2015,2018,33248.0,39.6
+Saturn,ION,Saturn ION,253,sedan,2003,2007,3774.0,68.3
+Ford,Excursion,Ford Excursion,252,suv,2000,2005,13849.0,99.3
+Kia,Telluride,Kia Telluride,251,suv,2020,2021,41187.0,20.8
+Audi,TT,Audi TT,246,coupe,2000,2020,19339.0,76.7
+Audi,Q8,Audi Q8,246,suv,2019,2020,67273.0,73.7
+Toyota,Land Cruiser,Toyota Land Cruiser,246,suv,1960,2020,37958.0,96.5
+BMW,3 Series Gran Turismo,BMW 3 Series Gran Turismo,246,wagon,2014,2019,25518.0,59.9
+Chevrolet,Monte Carlo,Chevrolet Monte Carlo,245,coupe,1971,2007,7568.0,156.0
+Pontiac,Firebird,Pontiac Firebird,245,coupe,1967,2002,22433.0,192.4
+Nissan,350Z,Nissan 350Z,243,convertible,2003,2009,10629.0,59.6
+Audi,R8,Audi R8,242,coupe,2008,2020,113920.0,89.7
+Ford,F-550 Super Duty,Ford F-550 Super Duty,240,truck,2006,2014,32252.0,140.7
+Audi,S6,Audi S6,237,sedan,2002,2020,38851.0,66.1
+Audi,A3 Sportback,Audi A3 Sportback,235,wagon,2016,2018,22915.0,58.2
+Lexus,LS 430,Lexus LS 430,232,sedan,2001,2006,8498.0,111.1
+Bentley,Continental GTC,Bentley Continental GTC,228,convertible,2007,2018,103753.0,159.5
+Mercury,Mountaineer,Mercury Mountaineer,228,suv,1997,2010,5501.0,87.2
+Scion,xD,Scion xD,228,hatchback,2008,2014,6650.0,79.4
+Lexus,NX Hybrid,Lexus NX Hybrid,227,suv,2015,2020,34325.0,46.2
+Audi,S5 Sportback,Audi S5 Sportback,227,sedan,2018,2020,46950.0,36.1
+Bentley,Continental GT,Bentley Continental GT,219,coupe,2004,2020,106657.0,108.2
+Volvo,S40,Volvo S40,219,sedan,2000,2011,5578.0,90.3
+Kia,Rio5,Kia Rio5,218,hatchback,2006,2020,8999.0,81.6
+Hyundai,Veracruz,Hyundai Veracruz,217,suv,2007,2012,8254.0,73.1
+Audi,S3,Audi S3,217,sedan,2015,2020,30987.0,41.8
+Ford,Crown Victoria,Ford Crown Victoria,217,sedan,1955,2011,6399.0,125.1
+Chevrolet,S-10,Chevrolet S-10,217,truck,1983,2004,5350.0,80.6
+INFINITI,Q70,INFINITI Q70,214,sedan,2014,2019,27450.0,91.4
+Porsche,Cayman,Porsche Cayman,214,coupe,2006,2016,46024.0,52.8
+Saturn,Aura,Saturn Aura,210,sedan,2007,2009,5102.0,77.0
+INFINITI,Q70L,INFINITI Q70L,210,sedan,2015,2019,31401.0,84.6
+Jaguar,XK-Series,Jaguar XK-Series,206,coupe,1958,2015,19429.0,110.0
+BMW,M6,BMW M6,205,sedan,1987,2019,46113.0,117.6
+Mazda,Tribute,Mazda Tribute,204,suv,2001,2011,4803.0,92.8
+Kia,Spectra,Kia Spectra,204,sedan,2002,2009,4152.0,103.2
+Saab,9-3,Saab 9-3,201,sedan,1999,2011,6300.0,94.9
+Chevrolet,C/K 1500,Chevrolet C/K 1500,199,truck,1979,1999,8649.0,167.7
+Mercedes-Benz,SLC-Class,Mercedes-Benz SLC-Class,198,convertible,2017,2020,40933.0,49.9
+Lexus,RX 300,Lexus RX 300,197,suv,1999,2003,5185.0,95.1
+FIAT,124 Spider,FIAT 124 Spider,197,convertible,1967,2020,21347.0,72.7
+Lexus,ES 300,Lexus ES 300,197,sedan,1992,2003,4825.0,89.4
+Chevrolet,Trailblazer EXT,Chevrolet Trailblazer EXT,195,suv,2002,2006,4670.0,130.2
+Buick,Cascada,Buick Cascada,194,convertible,2016,2019,23438.0,42.6
+Subaru,BRZ,Subaru BRZ,193,coupe,2013,2020,20185.0,24.5
+Nissan,Cube,Nissan Cube,190,wagon,2009,2014,6238.0,80.4
+Hyundai,Palisade,Hyundai Palisade,190,suv,2020,2020,39994.0,35.2
+Chevrolet,Silverado Classic 1500,Chevrolet Silverado Classic 1500,189,truck,2007,2007,9305.0,53.6
+Mercedes-Benz,Metris,Mercedes-Benz Metris,189,van,2016,2020,28794.0,94.7
+Toyota,Prius Plug-In,Toyota Prius Plug-In,188,hatchback,2012,2015,12559.0,75.1
+Mazda,CX-30,Mazda CX-30,188,suv,2020,2020,24878.0,57.5
+Porsche,718 Cayman,Porsche 718 Cayman,188,coupe,2017,2020,65770.0,73.3
+Lexus,RX 400h,Lexus RX 400h,184,suv,2006,2008,8875.0,67.4
+Ferrari,488,Ferrari 488,183,coupe,2016,2020,297044.0,124.9
+Subaru,Impreza WRX STI,Subaru Impreza WRX STI,181,sedan,2004,2014,20476.0,61.3
+Kia,Soul EV,Kia Soul EV,179,wagon,2015,2019,13506.0,53.2
+Chevrolet,Malibu Hybrid,Chevrolet Malibu Hybrid,179,sedan,2008,2019,16260.0,61.8
+Ford,Escape Hybrid,Ford Escape Hybrid,178,suv,2005,2020,9781.0,91.3
+Cadillac,STS,Cadillac STS,178,sedan,2005,2011,6982.0,94.9
+INFINITI,M37,INFINITI M37,177,sedan,2011,2013,14388.0,55.6
+Suzuki,SX4,Suzuki SX4,177,suv,2007,2013,5887.0,83.6
+Volkswagen,Eos,Volkswagen Eos,176,convertible,2007,2016,9136.0,54.3
+Cadillac,CTS Coupe,Cadillac CTS Coupe,175,coupe,2011,2014,15227.0,36.3
+Buick,Century,Buick Century,174,sedan,1955,2005,3546.0,98.5
+Pontiac,Torrent,Pontiac Torrent,173,suv,2006,2009,5108.0,84.4
+GMC,Envoy XL,GMC Envoy XL,173,suv,2002,2006,5154.0,96.0
+Buick,Rendezvous,Buick Rendezvous,173,suv,2002,2007,4302.0,87.6
+Acura,RLX,Acura RLX,173,sedan,2014,2020,24906.0,82.8
+Mitsubishi,Eclipse,Mitsubishi Eclipse,172,coupe,1990,2012,5384.0,63.2
+INFINITI,EX35,INFINITI EX35,171,suv,2008,2012,10122.0,71.0
+Saturn,Outlook,Saturn Outlook,170,suv,2007,2010,6176.0,74.7
+BMW,X5 M,BMW X5 M,169,suv,2010,2020,55189.0,71.2
+Honda,CR-Z,Honda CR-Z,169,hatchback,2011,2016,9296.0,55.2
+Volkswagen,Golf R,Volkswagen Golf R,168,hatchback,2012,2019,28527.0,52.7
+Mitsubishi,Galant,Mitsubishi Galant,168,sedan,1999,2012,4652.0,93.5
+Honda,Accord Crosstour,Honda Accord Crosstour,167,suv,2010,2011,9698.0,57.1
+Land Rover,LR2,Land Rover LR2,166,suv,2008,2015,10873.0,67.3
+RAM,5500 Chassis,RAM 5500 Chassis,166,truck,2011,2019,42202.0,87.9
+Lincoln,Aviator,Lincoln Aviator,166,suv,2003,2020,46396.0,64.5
+Pontiac,Grand Am,Pontiac Grand Am,164,sedan,1973,2005,8417.0,144.9
+Toyota,Corolla Hybrid,Toyota Corolla Hybrid,164,sedan,2020,2021,21481.0,54.1
+Chevrolet,Silverado 3500,Chevrolet Silverado 3500,164,truck,2001,2006,15701.0,111.6
+Porsche,718 Boxster,Porsche 718 Boxster,162,convertible,2017,2020,66205.0,74.8
+Hyundai,Elantra Touring,Hyundai Elantra Touring,160,hatchback,2009,2012,6601.0,59.1
+Lexus,SC 430,Lexus SC 430,158,convertible,2002,2008,14945.0,52.1
+Mazda,MAZDA2,Mazda MAZDA2,157,hatchback,2011,2014,6460.0,71.3
+Chevrolet,Uplander,Chevrolet Uplander,155,minivan,2005,2008,4840.0,95.1
+Chevrolet,Cavalier,Chevrolet Cavalier,153,sedan,1985,2005,2710.0,90.4
+Audi,e-tron,Audi e-tron,152,suv,2019,2020,59741.0,87.9
+Chevrolet,City Express,Chevrolet City Express,152,van,2015,2018,12980.0,81.8
+Subaru,Tribeca,Subaru Tribeca,151,suv,2008,2014,9173.0,67.8
+Nissan,NV Passenger,Nissan NV Passenger,149,van,2012,2020,28923.0,39.8
+Ford,Five Hundred,Ford Five Hundred,148,sedan,2005,2007,4256.0,104.9
+Porsche,Cayenne E-Hybrid,Porsche Cayenne E-Hybrid,148,suv,2015,2019,59062.0,66.0
+Volkswagen,Rabbit,Volkswagen Rabbit,148,hatchback,1980,2009,5191.0,88.2
+Chevrolet,SSR,Chevrolet SSR,146,convertible,2003,2006,24508.0,90.9
+Toyota,Supra,Toyota Supra,146,coupe,1987,2021,53940.0,106.8
+Mercury,Sable,Mercury Sable,144,sedan,1988,2009,3953.0,99.2
+Scion,iA,Scion iA,143,sedan,2016,2016,10771.0,74.5
+Ford,Freestyle,Ford Freestyle,143,suv,2005,2007,4363.0,70.3
+Chevrolet,Chevelle,Chevrolet Chevelle,143,coupe,1964,1973,57264.0,200.5
+Acura,RL,Acura RL,140,sedan,1997,2011,6823.0,84.4
+Lexus,GS 300,Lexus GS 300,140,sedan,1998,2006,7595.0,68.4
+Buick,Encore GX,Buick Encore GX,140,suv,2020,2020,26867.0,37.2
+Buick,Regal Sportback,Buick Regal Sportback,136,sedan,2018,2020,22667.0,97.2
+Bentley,Bentayga,Bentley Bentayga,136,suv,2017,2020,153280.0,81.4
+INFINITI,M35,INFINITI M35,135,sedan,2006,2010,8227.0,103.3
+RAM,C/V,RAM C/V,132,van,2012,2015,8293.0,104.5
+Mercedes-Benz,CL-Class,Mercedes-Benz CL-Class,132,coupe,1999,2013,19162.0,165.9
+Scion,iM,Scion iM,132,hatchback,2016,2016,12711.0,80.8
+Mitsubishi,Endeavor,Mitsubishi Endeavor,130,suv,2004,2011,5222.0,83.2
+Kia,Optima Hybrid Plug-In ,Kia Optima Hybrid Plug-In,130,sedan,2017,2019,18617.0,66.9
+Ferrari,458 Italia,Ferrari 458 Italia,130,coupe,2010,2015,224549.0,143.0
+Ford,F-250,Ford F-250,128,truck,1955,1999,11388.0,130.7
+Volvo,V90,Volvo V90,128,wagon,2017,2020,41380.0,86.5
+Lexus,LS 500,Lexus LS 500,127,other,2018,2019,62713.0,53.4
+Chrysler,Crossfire,Chrysler Crossfire,126,coupe,2004,2008,9610.0,71.6
+Lexus,RC 200t,Lexus RC 200t,125,coupe,2016,2017,30720.0,41.0
+Mitsubishi,Lancer Evolution,Mitsubishi Lancer Evolution,125,sedan,2003,2015,31036.0,57.3
+BMW,X6 M,BMW X6 M,124,suv,2011,2020,55003.0,61.3
+Cadillac,Escalade EXT,Cadillac Escalade EXT,124,truck,2002,2013,17653.0,84.7
+Pontiac,GTO,Pontiac GTO,123,coupe,1964,2006,32766.0,108.9
+Bentley,Flying Spur,Bentley Flying Spur,121,sedan,2014,2020,110333.0,118.0
+BMW,5 Series Gran Turismo,BMW 5 Series Gran Turismo,120,wagon,2010,2017,21690.0,60.2
+Chevrolet,C/K 10,Chevrolet C/K 10,119,truck,1961,1986,25374.0,151.4
+Nissan,GT-R,Nissan GT-R,118,coupe,2009,2020,83968.0,68.0
+Volkswagen,Arteon,Volkswagen Arteon,118,sedan,2019,2020,33590.0,81.3
+Volvo,C70,Volvo C70,117,convertible,1999,2013,9056.0,61.8
+Honda,Civic Type R,Honda Civic Type R,116,hatchback,2017,2020,36715.0,37.6
+Volkswagen,Jetta GLI,Volkswagen Jetta GLI,116,sedan,2019,2020,24874.0,32.4
+Rolls-Royce,Ghost,Rolls-Royce Ghost,115,sedan,2010,2020,162922.0,110.7
+Chrysler,Pacifica Hybrid,Chrysler Pacifica Hybrid,115,minivan,2017,2020,33963.0,76.8
+Lamborghini,Huracan,Lamborghini Huracan,115,coupe,2015,2020,217053.0,79.6
+Chrysler,Voyager,Chrysler Voyager,114,minivan,2000,2020,22750.0,42.7
+Dodge,Caravan,Dodge Caravan,112,minivan,1995,2007,3330.0,124.0
+Cadillac,Eldorado,Cadillac Eldorado,112,coupe,1954,2002,19920.0,119.5
+Audi,A4 Avant,Audi A4 Avant,111,wagon,2002,2012,9134.0,66.0
+Chevrolet,Bel Air,Chevrolet Bel Air,111,sedan,1951,1966,54698.0,305.8
+Hyundai,Equus,Hyundai Equus,110,sedan,2011,2016,17011.0,52.9
+Pontiac,Solstice,Pontiac Solstice,109,convertible,2006,2009,12380.0,104.1
+Dodge,Viper,Dodge Viper,108,convertible,1992,2017,71424.0,133.5
+Chevrolet,Silverado Classic 2500HD,Chevrolet Silverado Classic 2500HD,107,truck,2007,2007,16613.0,80.7
+Chrysler,Aspen,Chrysler Aspen,105,suv,2007,2009,7435.0,95.4
+Pontiac,G8,Pontiac G8,103,sedan,2008,2009,14615.0,68.6
+Ford,Freestar,Ford Freestar,102,minivan,2004,2007,3786.0,115.8
+Toyota,Mirai,Toyota Mirai,101,sedan,2016,2019,14233.0,49.1
+Buick,Regal TourX,Buick Regal TourX,101,wagon,2018,2019,27087.0,109.0
+Ford,Focus RS,Ford Focus RS,100,hatchback,2016,2018,33736.0,26.3
+Toyota,86,Toyota 86,100,coupe,2017,2020,23877.0,34.0
+Hyundai,Elantra Coupe,Hyundai Elantra Coupe,99,coupe,2013,2014,8385.0,68.7
+Suzuki,Grand Vitara,Suzuki Grand Vitara,99,suv,1999,2013,6099.0,74.8
+Lamborghini,Gallardo,Lamborghini Gallardo,99,coupe,2004,2014,123565.0,137.8
+Saturn,S-Series,Saturn S-Series,99,sedan,1994,2002,2752.0,96.0
+Audi,S7,Audi S7,99,sedan,2013,2020,46125.0,47.6
+Lexus,LX 470,Lexus LX 470,98,suv,1998,2007,13619.0,120.3
+Land Rover,Defender,Land Rover Defender,97,suv,1983,2020,84130.0,151.6
+BMW,M2,BMW M2,97,coupe,2016,2020,49844.0,40.0
+Chevrolet,Malibu Maxx,Chevrolet Malibu Maxx,97,hatchback,2004,2007,4076.0,80.8
+Mercedes-Benz,B-Class,Mercedes-Benz B-Class,96,wagon,2014,2017,17134.0,79.1
+Suzuki,XL-7,Suzuki XL-7,95,suv,2001,2009,4984.0,121.6
+BMW,i8,BMW i8,94,coupe,2014,2019,82625.0,41.7
+Nissan,Rogue Hybrid,Nissan Rogue Hybrid,93,suv,2017,2019,21226.0,73.4
+Mercedes-Benz,R-Class,Mercedes-Benz R-Class,93,wagon,2006,2012,10049.0,100.8
+Hummer,H2 SUT,Hummer H2 SUT,92,suv,2005,2009,27038.0,97.8
+Audi,S8,Audi S8,92,sedan,2001,2020,46284.0,81.7
+Dodge,Stratus,Dodge Stratus,91,sedan,1997,2006,3328.0,178.8
+Hyundai,Ioniq Electric,Hyundai Ioniq Electric,90,hatchback,2017,2019,18379.0,62.4
+Volvo,V70,Volvo V70,89,wagon,1998,2010,5005.0,84.7
+Subaru,B9 Tribeca,Subaru B9 Tribeca,89,suv,2006,2007,6421.0,95.0
+Pontiac,G5,Pontiac G5,89,coupe,2007,2009,4580.0,117.7
+Cadillac,CTS-V,Cadillac CTS-V,89,sedan,2005,2019,45618.0,51.6
+Mazda,MAZDASPEED3,Mazda MAZDASPEED3,88,hatchback,2007,2013,10448.0,82.9
+Ford,Bronco,Ford Bronco,88,suv,1966,1996,50038.0,112.7
+BMW,8 Series,BMW 8 Series,86,coupe,1991,2021,85359.0,116.6
+Hyundai,Santa Fe XL,Hyundai Santa Fe XL,86,suv,2019,2019,29243.0,54.9
+RAM,Dakota,RAM Dakota,85,truck,2011,2011,13087.0,92.6
+Ford,Windstar,Ford Windstar,85,minivan,1995,2003,4011.0,364.3
+Lexus,UX,Lexus UX,84,suv,2019,2020,30718.0,48.9
+Saturn,L-Series,Saturn L-Series,84,sedan,2000,2003,3319.0,97.8
+INFINITI,G25,INFINITI G25,83,sedan,2011,2012,9906.0,70.5
+Subaru,XV Crosstrek Hybrid,Subaru XV Crosstrek Hybrid,83,suv,2014,2015,14765.0,39.6
+Dodge,Magnum,Dodge Magnum,83,wagon,2005,2008,6919.0,86.5
+INFINITI,Q50 Hybrid,INFINITI Q50 Hybrid,82,sedan,2014,2018,21112.0,49.4
+Ferrari,California,Ferrari California,82,convertible,2009,2014,100847.0,109.9
+Porsche,Panamera E-Hybrid,Porsche Panamera E-Hybrid,81,sedan,2014,2020,94102.0,89.6
+Lexus,HS 250h,Lexus HS 250h,81,sedan,2010,2012,10231.0,77.0
+BMW,Z3,BMW Z3,80,convertible,1996,2002,9496.0,114.5
+Ford,Mustang SVT Cobra,Ford Mustang SVT Cobra,80,convertible,1993,2004,20269.0,116.6
+Lexus,RC F,Lexus RC F,79,coupe,2015,2020,53890.0,64.3
+Audi,TTS,Audi TTS,78,coupe,2009,2020,33421.0,80.5
+Rolls-Royce,Wraith,Rolls-Royce Wraith,78,coupe,2014,2019,197509.0,117.6
+Subaru,Baja,Subaru Baja,78,truck,2003,2006,8172.0,126.9
+Ford,Model A,Ford Model A,77,convertible,1927,1931,28655.0,259.4
+Kia,Rondo,Kia Rondo,76,suv,2007,2010,4658.0,94.5
+Mitsubishi,Outlander Hybrid Plug-in ,Mitsubishi Outlander Hybrid Plug-in,76,suv,2018,2020,25901.0,111.6
+Lexus,ES Hybrid,Lexus ES Hybrid,75,sedan,2019,2020,45291.0,48.3
+Kia,K900,Kia K900,74,sedan,2015,2019,25906.0,50.5
+Ford,E-Series Chassis,Ford E-Series Chassis,74,other,2009,2019,22470.0,108.5
+Chevrolet,El Camino,Chevrolet El Camino,74,coupe,1959,1987,23178.0,188.5
+Mercury,Montego,Mercury Montego,73,sedan,1969,2007,4961.0,106.4
+Bentley,Continental Flying Spur,Bentley Continental Flying Spur,73,sedan,2006,2013,46797.0,152.5
+Audi,RS 7,Audi RS 7,73,sedan,2014,2018,67101.0,69.1
+Lexus,RC 300,Lexus RC 300,73,coupe,2016,2018,32568.0,54.4
+Scion,xA,Scion xA,72,hatchback,2004,2006,4484.0,63.1
+Ford,Focus Electric,Ford Focus Electric,72,hatchback,2012,2018,10975.0,89.3
+Hyundai,Sonata Hybrid Plug-In ,Hyundai Sonata Hybrid Plug-In,72,sedan,2016,2019,18255.0,64.1
+Mitsubishi,Eclipse Spyder,Mitsubishi Eclipse Spyder,72,convertible,1998,2012,6527.0,81.0
+Jaguar,S-TYPE,Jaguar S-TYPE,71,sedan,1967,2008,6092.0,184.4
+Volvo,C30,Volvo C30,71,hatchback,2008,2013,7832.0,94.1
+Pontiac,Bonneville,Pontiac Bonneville,71,sedan,1960,2005,5930.0,203.8
+Ford,Transit Chassis,Ford Transit Chassis,70,van,2015,2020,33243.0,68.9
+Lincoln,Corsair,Lincoln Corsair,70,suv,2020,2020,43133.0,70.5
+Land Rover,LR3,Land Rover LR3,69,suv,2005,2009,18449.0,107.7
+Lexus,UX Hybrid,Lexus UX Hybrid,69,suv,2019,2020,33393.0,35.9
+Toyota,Celica,Toyota Celica,69,coupe,1979,2005,5793.0,89.8
+Lexus,LC,Lexus LC,69,coupe,2018,2021,77299.0,36.9
+Dodge,Neon,Dodge Neon,69,sedan,1995,2005,3064.0,97.2
+Chevrolet,Spark EV,Chevrolet Spark EV,68,hatchback,2014,2016,9029.0,83.5
+Chevrolet,Venture,Chevrolet Venture,68,minivan,1998,2005,3896.0,107.1
+Buick,Park Avenue,Buick Park Avenue,67,sedan,1993,2005,4070.0,98.0
+Mercedes-Benz,Metris Cargo,Mercedes-Benz Metris Cargo,67,van,2016,2020,25509.0,69.5
+Mercedes-Benz,300-Class,Mercedes-Benz 300-Class,66,coupe,1959,1993,38006.0,201.3
+Ford,F-350,Ford F-350,66,truck,1966,1997,11910.0,154.9
+Mazda,B-Series,Mazda B-Series,65,truck,1991,2009,5586.0,69.5
+Lamborghini,Aventador,Lamborghini Aventador,65,convertible,2012,2020,358807.0,96.8
+Ford,Taurus X,Ford Taurus X,65,suv,2008,2009,5526.0,46.7
+Hyundai,Entourage,Hyundai Entourage,65,minivan,2007,2008,4883.0,54.8
+GMC,Sonoma,GMC Sonoma,65,truck,1994,2004,5522.0,58.7
+Aston Martin,DB11,Aston Martin DB11,64,coupe,2017,2020,155578.0,81.0
+Ford,F-100,Ford F-100,64,truck,1949,1982,30245.0,189.7
+Lincoln,LS,Lincoln LS,64,sedan,2000,2006,5128.0,103.8
+Oldsmobile,Alero,Oldsmobile Alero,64,sedan,1999,2004,3347.0,210.5
+Buick,Rainier,Buick Rainier,64,suv,2004,2007,5239.0,142.7
+Mazda,RX-8,Mazda RX-8,63,coupe,2004,2011,8539.0,74.9
+Ferrari,California T,Ferrari California T,63,convertible,2015,2018,154576.0,120.2
+Chevrolet,Silverado 1500HD,Chevrolet Silverado 1500HD,63,truck,2001,2006,9661.0,49.8
+Saab,9-5,Saab 9-5,63,sedan,2000,2011,6677.0,144.5
+Acura,RSX,Acura RSX,62,coupe,2002,2006,6251.0,38.9
+Chevrolet,Nova,Chevrolet Nova,62,sedan,1963,1979,40262.0,147.4
+Audi,RS 5,Audi RS 5,62,coupe,2013,2019,50422.0,63.1
+Cadillac,XLR,Cadillac XLR,61,convertible,2004,2009,22078.0,112.1
+Scion,iQ,Scion iQ,61,hatchback,2012,2015,7810.0,45.0
+Aston Martin,V8 Vantage,Aston Martin V8 Vantage,60,convertible,1979,2016,59762.0,135.6
+MINI,Cooper Coupe,MINI Cooper Coupe,60,coupe,2012,2015,11753.0,64.0
+Mercedes-Benz,380-Class,Mercedes-Benz 380-Class,60,convertible,1981,1985,12880.0,234.4
+Saturn,Sky,Saturn Sky,60,convertible,2007,2009,11756.0,66.4
+Cadillac,Seville,Cadillac Seville,60,sedan,1976,2004,5260.0,156.6
+Honda,S2000,Honda S2000,58,convertible,2000,2009,24022.0,103.1
+Chevrolet,Tracker,Chevrolet Tracker,58,suv,1999,2004,4765.0,93.7
+Dodge,Sprinter Cargo,Dodge Sprinter Cargo,58,van,2003,2009,14998.0,115.3
+Freightliner,Sprinter,Freightliner Sprinter,58,van,2002,2020,33019.0,78.6
+MINI,Cooper Paceman,MINI Cooper Paceman,58,hatchback,2013,2016,13294.0,78.4
+GMC,Sierra 3500,GMC Sierra 3500,58,truck,1989,2006,12947.0,157.8
+Chevrolet,C/K 3500,Chevrolet C/K 3500,57,truck,1989,2000,8565.0,133.5
+Plymouth,Prowler,Plymouth Prowler,57,convertible,1997,2001,33636.0,137.2
+Land Rover,Range Rover Hybrid,Land Rover Range Rover Hybrid,56,suv,2020,2020,93026.0,45.5
+Chevrolet,Caprice,Chevrolet Caprice,56,sedan,1966,2015,13274.0,141.0
+McLaren,570S,McLaren 570S,55,coupe,2016,2020,162842.0,76.3
+Chevrolet,Classic,Chevrolet Classic,55,sedan,2004,2005,3178.0,93.8
+GMC,Sierra 1500 Limited,GMC Sierra 1500 Limited,55,truck,2019,2019,35599.0,33.8
+smart,fortwo electric drive,smart fortwo electric drive,54,hatchback,2013,2019,11827.0,142.7
+Hyundai,Tiburon,Hyundai Tiburon,54,coupe,1997,2008,4816.0,56.9
+Volkswagen,Jetta Hybrid,Volkswagen Jetta Hybrid,54,sedan,2013,2016,11008.0,67.4
+Cadillac,CT5,Cadillac CT5,54,sedan,2020,2020,43037.0,74.0
+RAM,4500 Chassis,RAM 4500 Chassis,54,truck,2011,2018,34741.0,91.3
+GMC,Sierra Classic 1500,GMC Sierra Classic 1500,54,truck,1999,2007,9218.0,94.7
+Hyundai,Venue,Hyundai Venue,53,suv,2020,2020,18456.0,114.4
+Rolls-Royce,Dawn,Rolls-Royce Dawn,53,convertible,2016,2019,258903.0,104.2
+Lexus,RC,Lexus RC,53,coupe,2019,2020,43754.0,31.7
+Cadillac,CTS-V Coupe,Cadillac CTS-V Coupe,52,coupe,2011,2014,38104.0,44.4
+Ferrari,812 Superfast,Ferrari 812 Superfast,52,coupe,2018,2020,368530.0,138.5
+Ferrari,F12 Berlinetta,Ferrari F12 Berlinetta,52,coupe,2013,2017,292405.0,123.8
+Jaguar,X-TYPE,Jaguar X-TYPE,52,sedan,2002,2008,4881.0,119.5
+INFINITI,Q40,INFINITI Q40,51,sedan,2015,2015,15575.0,36.8
+Chevrolet,SS,Chevrolet SS,51,sedan,2014,2017,38097.0,31.6
+McLaren,720S,McLaren 720S,51,convertible,2018,2020,287750.0,96.1
+Acura,MDX Hybrid Sport,Acura MDX Hybrid Sport,50,suv,2017,2020,40282.0,38.9
+GMC,Sierra 2500HD Classic,GMC Sierra 2500HD Classic,50,truck,2007,2007,17198.0,122.3
+Ford,Econoline Wagon,Ford Econoline Wagon,49,van,2004,2013,14543.0,116.3
+Lincoln,Mark LT,Lincoln Mark LT,49,truck,2006,2008,11922.0,53.6
+Mazda,MPV,Mazda MPV,49,minivan,1996,2006,3775.0,130.1
+Volvo,V50,Volvo V50,48,wagon,2005,2011,5899.0,84.5
+Bentley,Mulsanne,Bentley Mulsanne,48,sedan,1988,2019,146139.0,153.9
+Jaguar,I-PACE,Jaguar I-PACE,48,suv,2019,2020,59814.0,157.0
+Acura,NSX,Acura NSX,47,coupe,1991,2020,115860.0,186.8
+Ferrari,599 GTB Fiorano,Ferrari 599 GTB Fiorano,46,coupe,2007,2011,259140.0,147.6
+Chevrolet,C/K 2500,Chevrolet C/K 2500,46,truck,1990,2000,7535.0,187.4
+Ferrari,F430 Spider,Ferrari F430 Spider,46,convertible,2005,2009,128292.0,233.6
+Kia,Seltos,Kia Seltos,46,suv,2021,2021,24315.0,37.7
+Aston Martin,Vanquish,Aston Martin Vanquish,45,coupe,2014,2018,157213.0,151.5
+Aston Martin,DB9,Aston Martin DB9,44,coupe,2005,2016,68133.0,132.4
+Nissan,300ZX,Nissan 300ZX,44,hatchback,1984,1996,12811.0,212.8
+GMC,Jimmy,GMC Jimmy,44,suv,1970,2001,9907.0,101.3
+INFINITI,FX37,INFINITI FX37,44,suv,2013,2013,16573.0,44.7
+BMW,X3 M,BMW X3 M,44,suv,2020,2021,70887.0,110.9
+Mercury,Cougar,Mercury Cougar,44,coupe,1968,2002,18214.0,181.3
+Kia,Amanti,Kia Amanti,42,sedan,2004,2009,4649.0,102.5
+Mercury,Monterey,Mercury Monterey,42,minivan,1952,2007,13133.0,133.8
+Pontiac,Sunfire,Pontiac Sunfire,42,coupe,1995,2005,3143.0,122.8
+Lexus,GS,Lexus GS,42,sedan,2018,2019,43944.0,93.7
+Toyota,MR2 Spyder,Toyota MR2 Spyder,42,convertible,2000,2005,10781.0,76.1
+Kia,Borrego,Kia Borrego,41,suv,2009,2009,6574.0,57.1
+Chevrolet,Astro,Chevrolet Astro,40,minivan,1995,2005,5301.0,151.6
+MINI,Roadster,MINI Roadster,40,convertible,2012,2015,13930.0,22.7
+Cadillac,Allante,Cadillac Allante,40,convertible,1987,1993,9045.0,229.1
+Buick,Riviera,Buick Riviera,40,coupe,1963,1999,16186.0,172.1
+BMW,6 Series Gran Turismo,BMW 6 Series Gran Turismo,39,wagon,2018,2019,47103.0,81.5
+INFINITI,QX4,INFINITI QX4,39,suv,1997,2003,4853.0,86.4
+Saturn,Astra,Saturn Astra,39,hatchback,2008,2008,4621.0,100.9
+Mercedes-Benz,SLS-Class,Mercedes-Benz SLS-Class,39,coupe,2011,2015,198396.0,256.4
+Lamborghini,Urus,Lamborghini Urus,39,suv,2019,2020,247797.0,67.2
+Mitsubishi,Montero Sport,Mitsubishi Montero Sport,38,suv,1999,2004,4376.0,130.3
+Volkswagen,Touareg 2,Volkswagen Touareg 2,38,suv,2008,2009,7570.0,76.8
+Pontiac,Montana SV6,Pontiac Montana SV6,38,minivan,2005,2009,4319.0,118.1
+Cadillac,Fleetwood,Cadillac Fleetwood,38,sedan,1939,1996,13813.0,266.1
+Ferrari,Portofino,Ferrari Portofino,38,convertible,2019,2020,228866.0,86.8
+Nissan,Altima Hybrid,Nissan Altima Hybrid,38,sedan,2007,2011,6675.0,43.1
+Oldsmobile,Cutlass,Oldsmobile Cutlass,38,coupe,1965,1999,30069.0,228.6
+Mazda,Protege,Mazda Protege,37,sedan,1993,2003,3302.0,52.0
+GMC,Yukon Hybrid,GMC Yukon Hybrid,37,suv,2008,2013,14802.0,96.2
+Suzuki,Kizashi,Suzuki Kizashi,37,sedan,2010,2013,7077.0,94.7
+Ferrari,GTC4Lusso T,Ferrari GTC4Lusso T,37,coupe,2018,2020,221735.0,140.4
+Suzuki,Forenza,Suzuki Forenza,37,sedan,2004,2008,3517.0,161.8
+Lotus,Evora,Lotus Evora,36,coupe,2010,2020,93708.0,246.2
+Ford,Escort,Ford Escort,36,wagon,1991,2003,3386.0,93.8
+MINI,Countryman Hybrid Plug-in ,MINI Countryman Hybrid Plug-in,36,suv,2018,2019,30158.0,61.4
+Ferrari,360 Spider,Ferrari 360 Spider,36,convertible,2001,2005,92604.0,148.2
+Lincoln,Zephyr,Lincoln Zephyr,36,sedan,1939,2006,11582.0,59.1
+Chevrolet,Silverado Classic 3500,Chevrolet Silverado Classic 3500,36,truck,2007,2007,17401.0,62.9
+Alfa Romeo,Spider,Alfa Romeo Spider,35,convertible,1976,1992,13286.0,240.9
+Dodge,RAM Van,Dodge RAM Van,35,van,1988,2003,6850.0,79.7
+Rolls-Royce,Phantom,Rolls-Royce Phantom,35,sedan,2004,2020,213260.0,187.8
+Ford,Model T,Ford Model T,35,other,1915,1927,18522.0,347.2
+Audi,RS 3,Audi RS 3,34,sedan,2017,2019,53009.0,40.7
+INFINITI,I35,INFINITI I35,34,sedan,2002,2004,4340.0,78.3
+Chevrolet,Tahoe Hybrid,Chevrolet Tahoe Hybrid,34,suv,2008,2013,12663.0,70.7
+Pontiac,Montana,Pontiac Montana,34,minivan,2000,2005,3514.0,60.2
+GMC,Suburban,GMC Suburban,34,suv,1966,1999,8000.0,142.5
+Cadillac,CTS Sport Wagon,Cadillac CTS Sport Wagon,34,wagon,2010,2014,13445.0,50.8
+Cadillac,ATS-V,Cadillac ATS-V,34,sedan,2016,2018,41968.0,41.0
+Oldsmobile,Aurora,Oldsmobile Aurora,34,sedan,1995,2003,3753.0,102.2
+Buick,Terraza,Buick Terraza,34,minivan,2005,2007,4798.0,76.9
+Mercedes-Benz,450-Class,Mercedes-Benz 450-Class,34,coupe,1973,1980,18083.0,274.3
+Cadillac,Escalade Hybrid,Cadillac Escalade Hybrid,33,suv,2009,2013,18772.0,78.1
+Ford,Coupe,Ford Coupe,33,coupe,1932,1947,54625.0,268.2
+GMC,Sierra 2500,GMC Sierra 2500,33,truck,1988,2004,7325.0,111.2
+Saab,9-7X,Saab 9-7X,33,suv,2005,2009,6781.0,52.1
+Kia,Niro Hybrid Plug-In,Kia Niro Hybrid Plug-In,33,suv,2018,2019,24388.0,54.8
+Isuzu,Rodeo,Isuzu Rodeo,32,suv,1995,2004,3841.0,145.5
+Toyota,Pickup,Toyota Pickup,32,truck,1980,1994,12293.0,101.3
+Ford,F-150 Heritage,Ford F-150 Heritage,32,truck,2004,2004,5721.0,127.3
+Ferrari,F430,Ferrari F430,32,coupe,2005,2009,112592.0,81.8
+Lexus,GS 200t,Lexus GS 200t,32,sedan,2016,2017,27153.0,68.2
+Chevrolet,Silverado 3500HD Chassis,Chevrolet Silverado 3500HD Chassis,31,truck,2014,2020,38094.0,166.2
+GMC,Safari,GMC Safari,31,van,1992,2005,5123.0,196.6
+Ford,Deluxe,Ford Deluxe,31,convertible,1934,1941,44139.0,221.7
+Volkswagen,R32,Volkswagen R32,31,hatchback,2004,2008,14135.0,96.8
+Subaru,Crosstrek Hybrid,Subaru Crosstrek Hybrid,30,suv,2016,2020,27949.0,75.8
+Acura,CL,Acura CL,30,coupe,1997,2003,3531.0,80.3
+Ford,F-150 SVT Lightning,Ford F-150 SVT Lightning,30,truck,1993,2004,23823.0,59.7
+Ferrari,GTC4Lusso,Ferrari GTC4Lusso,30,hatchback,2017,2020,266326.0,154.3
+Chevrolet,Silverado 2500,Chevrolet Silverado 2500,30,truck,1999,2004,9488.0,102.2
+Chrysler,300M,Chrysler 300M,30,sedan,2000,2004,3700.0,71.7
+Bentley,Continental Supersports,Bentley Continental Supersports,30,convertible,2010,2018,134034.0,133.7
+Chevrolet,3100,Chevrolet 3100,30,other,1948,1959,43737.0,165.8
+Mitsubishi,Raider,Mitsubishi Raider,30,truck,2006,2009,6985.0,118.6
+Buick,Roadmaster,Buick Roadmaster,30,sedan,1947,1996,14034.0,191.0
+GMC,Envoy XUV,GMC Envoy XUV,29,suv,2004,2005,5526.0,72.3
+Jeep,CJ-7,Jeep CJ-7,29,suv,1976,1986,17595.0,89.6
+Oldsmobile,Bravada,Oldsmobile Bravada,29,suv,1994,2004,4369.0,162.4
+Toyota,ECHO,Toyota ECHO,29,coupe,2000,2005,3691.0,63.3
+Chevrolet,Silverado Hybrid,Chevrolet Silverado Hybrid,29,truck,2009,2013,14813.0,93.3
+MG,MGB,MG MGB,29,convertible,1966,1980,10337.0,231.2
+Ford,Fairlane,Ford Fairlane,29,sedan,1955,1970,32189.0,336.3
+Bentley,Arnage,Bentley Arnage,29,sedan,1999,2007,38288.0,137.7
+BMW,Z3 M,BMW Z3 M,28,convertible,1998,2002,28722.0,154.8
+Plymouth,Barracuda,Plymouth Barracuda,28,coupe,1965,1974,57110.0,263.8
+Volkswagen,EuroVan,Volkswagen EuroVan,27,van,1993,2003,18020.0,115.3
+Hyundai,XG350,Hyundai XG350,27,sedan,2002,2005,3828.0,79.3
+Dodge,Intrepid,Dodge Intrepid,27,sedan,1995,2004,3104.0,136.7
+Cadillac,ELR,Cadillac ELR,27,coupe,2014,2016,21450.0,121.9
+Mitsubishi,3000GT,Mitsubishi 3000GT,27,hatchback,1991,1998,14562.0,129.2
+Fisker,Karma,Fisker Karma,26,sedan,2012,2012,39387.0,92.5
+Chevrolet,210,Chevrolet 210,26,wagon,1953,1957,44379.0,270.7
+INFINITI,QX60 Hybrid,INFINITI QX60 Hybrid,26,suv,2014,2017,17566.0,47.5
+Audi,RS 5 Sportback,Audi RS 5 Sportback,26,sedan,2019,2019,73353.0,40.8
+INFINITI,I30,INFINITI I30,26,sedan,1997,2001,3607.0,138.8
+Hummer,H3T,Hummer H3T,26,truck,2009,2010,22086.0,95.3
+Porsche,Cayenne Hybrid,Porsche Cayenne Hybrid,26,suv,2011,2014,22285.0,47.8
+Ford,Explorer Sport,Ford Explorer Sport,26,suv,2001,2003,3246.0,74.7
+McLaren,600LT,McLaren 600LT,25,convertible,2019,2020,238547.0,148.4
+Mitsubishi,Lancer Sportback,Mitsubishi Lancer Sportback,25,hatchback,2004,2014,7016.0,83.1
+Jeep,CJ-5,Jeep CJ-5,25,suv,1965,1983,19658.0,130.8
+Aston Martin,Rapide,Aston Martin Rapide,24,sedan,2010,2019,83590.0,91.0
+Porsche,Taycan,Porsche Taycan,24,sedan,2020,2020,165067.0,95.4
+Chevrolet,Lumina,Chevrolet Lumina,24,sedan,1991,2001,5580.0,131.4
+Audi,Q5 Hybrid Plug-in,Audi Q5 Hybrid Plug-in,24,suv,2020,2020,51284.0,83.3
+Chrysler,Concorde,Chrysler Concorde,24,sedan,1994,2004,4139.0,112.9
+Lexus,GS Hybrid,Lexus GS Hybrid,24,sedan,2007,2017,15314.0,75.5
+Dodge,RAM 3500 Chassis ,Dodge RAM 3500 Chassis,24,other,2008,2010,20202.0,110.2
+Acura,RLX Hybrid Sport,Acura RLX Hybrid Sport,24,sedan,2014,2020,37091.0,80.0
+Mercury,Mariner Hybrid,Mercury Mariner Hybrid,24,suv,2006,2010,5461.0,68.3
+McLaren,MP4-12C,McLaren MP4-12C,24,coupe,2012,2014,105544.0,166.0
+Cadillac,ATS-V Coupe,Cadillac ATS-V Coupe,24,coupe,2016,2018,43366.0,166.2
+Chevrolet,Astro Cargo,Chevrolet Astro Cargo,24,van,1995,2005,6839.0,142.9
+Lexus,LS 400,Lexus LS 400,24,sedan,1991,2000,4842.0,153.1
+Ford,Ranchero,Ford Ranchero,23,truck,1957,1978,17349.0,268.3
+Oldsmobile,Silhouette,Oldsmobile Silhouette,23,van,1991,2004,3064.0,154.8
+Rolls-Royce,Silver Spur,Rolls-Royce Silver Spur,23,sedan,1981,1997,24788.0,170.0
+Saab,9-3 SportCombi,Saab 9-3 SportCombi,23,wagon,2006,2010,6983.0,71.5
+McLaren,570GT,McLaren 570GT,23,coupe,2017,2019,148716.0,101.6
+Hyundai,Ioniq Hybrid Plug-In ,Hyundai Ioniq Hybrid Plug-In,23,hatchback,2018,2020,22718.0,67.1
+Aston Martin,Vantage,Aston Martin Vantage,23,coupe,2019,2020,140196.0,112.4
+Suzuki,Equator,Suzuki Equator,23,truck,2009,2012,11401.0,28.4
+Ferrari,360,Ferrari 360,23,coupe,1999,2004,121065.0,216.7
+Shelby,Cobra,Shelby Cobra,23,convertible,1962,1969,100802.0,175.8
+Ford,Falcon,Ford Falcon,23,sedan,1960,1970,21239.0,301.6
+Lotus,Elise,Lotus Elise,22,convertible,2000,2011,94793.0,182.0
+Oldsmobile,Intrigue,Oldsmobile Intrigue,22,sedan,1998,2002,3116.0,108.7
+Ferrari,430 Scuderia,Ferrari 430 Scuderia,22,convertible,2008,2009,251035.0,219.2
+INFINITI,Q45,INFINITI Q45,22,sedan,1997,2006,6065.0,69.8
+BMW,M8,BMW M8,22,coupe,2020,2020,130990.0,183.4
+Aston Martin,DBS,Aston Martin DBS,22,coupe,2009,2020,215218.0,112.5
+McLaren,650S,McLaren 650S,22,convertible,2015,2016,153057.0,109.0
+Dodge,Coronet,Dodge Coronet,21,coupe,1953,1970,41135.0,298.7
+Volkswagen,Atlas Cross Sport,Volkswagen Atlas Cross Sport,21,suv,2020,2020,36240.0,54.3
+Rolls-Royce,Cullinan,Rolls-Royce Cullinan,21,suv,2019,2020,346791.0,125.8
+Porsche,944,Porsche 944,21,hatchback,1983,1990,19010.0,131.2
+Alfa Romeo,4C,Alfa Romeo 4C,21,coupe,2015,2019,56545.0,117.0
+Acura,ZDX,Acura ZDX,21,suv,2010,2013,15337.0,146.8
+Nissan,Murano CrossCabriolet,Nissan Murano CrossCabriolet,21,suv,2011,2014,14233.0,32.8
+Oldsmobile,442,Oldsmobile 442,21,coupe,1965,1972,52645.0,357.6
+Audi,Allroad,Audi Allroad,20,wagon,2002,2005,6478.0,139.4
+Ferrari,575M,Ferrari 575M,20,coupe,2002,2005,124117.0,133.2
+Karma,Revero,Karma Revero,20,sedan,2018,2019,73469.0,102.6
+Ferrari,FF,Ferrari FF,20,hatchback,2012,2015,132666.0,118.7
+Ferrari,F355,Ferrari F355,20,convertible,1995,1999,87555.0,200.0
+INFINITI,M56,INFINITI M56,20,sedan,2011,2013,15222.0,86.8
+Mitsubishi,Montero,Mitsubishi Montero,20,suv,1995,2006,5679.0,115.6
+Pontiac,Fiero,Pontiac Fiero,20,coupe,1984,1988,10337.0,158.0
+Ford,F-450 Super Duty Chassis,Ford F-450 Super Duty Chassis,20,truck,2008,2019,26126.0,109.1
+Acura,ILX Hybrid,Acura ILX Hybrid,20,sedan,2013,2014,12320.0,84.0
+Ford,GT,Ford GT,20,coupe,2005,2018,536397.0,253.4
+Honda,Prelude,Honda Prelude,20,coupe,1989,2001,6814.0,218.1
+Dodge,Stealth,Dodge Stealth,19,hatchback,1991,1995,14533.0,98.7
+AM General,Hummer,AM General Hummer,19,suv,1993,2000,76829.0,175.8
+Oldsmobile,Cutlass Supreme,Oldsmobile Cutlass Supreme,19,convertible,1966,1997,12752.0,270.9
+Isuzu,Ascender,Isuzu Ascender,19,suv,2004,2008,4558.0,189.1
+Pontiac,Aztek,Pontiac Aztek,19,suv,2001,2005,3568.0,48.5
+Chevrolet,Biscayne,Chevrolet Biscayne,19,sedan,1959,1968,39754.0,249.1
+Ferrari,Testarossa,Ferrari Testarossa,19,coupe,1985,1992,130717.0,303.8
+Ford,Galaxie 500,Ford Galaxie 500,19,other,1962,1967,22409.0,194.9
+Lexus,GS 430,Lexus GS 430,19,sedan,2001,2006,7452.0,167.4
+Rolls-Royce,Phantom Drophead Coupe,Rolls-Royce Phantom Drophead Coupe,19,convertible,2009,2016,214609.0,356.7
+Lexus,GS F,Lexus GS F,18,sedan,2016,2020,62378.0,106.9
+Ford,Torino,Ford Torino,18,coupe,1968,1975,25753.0,152.0
+Chevrolet,Silverado SS,Chevrolet Silverado SS,18,truck,2003,2006,13526.0,68.3
+Hummer,H1,Hummer H1,18,suv,1994,2004,64004.0,122.4
+INFINITI,IPL G,INFINITI IPL G,18,convertible,2011,2013,15656.0,92.6
+Maserati,Coupe,Maserati Coupe,18,coupe,2002,2006,22296.0,194.6
+RAM,ProMaster Chassis,RAM ProMaster Chassis,18,truck,2014,2019,23062.0,179.1
+Volvo,S70,Volvo S70,18,sedan,1998,2000,3358.0,146.7
+Chevrolet,Prizm,Chevrolet Prizm,18,sedan,1998,2002,3145.0,36.6
+Mercedes-Benz,SLR McLaren,Mercedes-Benz SLR McLaren,17,convertible,2005,2009,337605.0,257.9
+Buick,Skylark,Buick Skylark,17,other,1953,1998,22855.0,152.6
+Volvo,240,Volvo 240,17,sedan,1984,1993,4652.0,252.8
+BMW,X4 M,BMW X4 M,17,suv,2020,2020,74579.0,84.4
+Mitsubishi,i-MiEV,Mitsubishi i-MiEV,17,hatchback,2012,2017,6652.0,97.0
+INFINITI,M45,INFINITI M45,17,sedan,2003,2010,7380.0,67.9
+GMC,C/K 1500 Series,GMC C/K 1500 Series,17,truck,1968,1986,20241.0,128.0
+Triumph,TR6,Triumph TR6,17,other,1971,1976,20060.0,226.6
+Ferrari,328,Ferrari 328,17,convertible,1986,1989,113214.0,250.8
+GMC,Sierra 1500HD,GMC Sierra 1500HD,16,truck,2001,2006,9160.0,94.2
+Cadillac,CT6-V,Cadillac CT6-V,16,sedan,2019,2020,84847.0,98.7
+Cadillac,CT6 Hybrid Plug-In ,Cadillac CT6 Hybrid Plug-In,16,sedan,2017,2018,35371.0,59.7
+Chrysler,Crossfire SRT-6,Chrysler Crossfire SRT-6,16,convertible,2005,2005,16576.0,160.4
+Nissan,Pathfinder Hybrid,Nissan Pathfinder Hybrid,16,suv,2014,2014,14414.0,24.0
+Isuzu,Trooper,Isuzu Trooper,16,suv,1996,2002,3791.0,83.6
+Mazda,626,Mazda 626,16,sedan,1990,2002,4963.0,68.8
+Porsche,928,Porsche 928,16,hatchback,1979,1995,38593.0,73.6
+Ford,Super Deluxe,Ford Super Deluxe,16,truck,1942,1951,42127.0,298.6
+Ford,Custom,Ford Custom,16,other,1949,1967,44803.0,253.0
+McLaren,GT,McLaren GT,16,coupe,2020,2020,222167.0,133.3
+Dodge,RAM Wagon,Dodge RAM Wagon,16,van,1989,2002,6237.0,69.4
+Jeep,Grand Wagoneer,Jeep Grand Wagoneer,15,suv,1984,1991,37796.0,263.8
+Aston Martin,DB7,Aston Martin DB7,15,convertible,1997,2003,35325.0,269.4
+SRT,Viper,SRT Viper,15,coupe,2013,2014,100582.0,110.5
+Ferrari,612 Scaglietti,Ferrari 612 Scaglietti,15,coupe,2005,2009,105483.0,231.3
+Cadillac,Series 62,Cadillac Series 62,15,other,1947,1962,53082.0,259.5
+Chevrolet,C/K 20,Chevrolet C/K 20,15,truck,1966,1987,18451.0,195.7
+Porsche,356,Porsche 356,15,convertible,1956,1965,97702.0,225.5
+Mazda,RX-7,Mazda RX-7,15,hatchback,1982,1994,16842.0,479.9
+INFINITI,FX45,INFINITI FX45,15,suv,2003,2008,8115.0,76.0
+Mercury,Villager,Mercury Villager,15,minivan,1995,2002,3176.0,173.5
+GMC,Sierra Classic 3500,GMC Sierra Classic 3500,15,truck,1999,2007,15194.0,202.0
+Plymouth,Fury,Plymouth Fury,15,coupe,1959,1975,19498.0,184.5
+Chrysler,Le Baron,Chrysler Le Baron,15,coupe,1982,1995,5054.0,148.1
+Hyundai,Veloster N,Hyundai Veloster N,14,coupe,2019,2020,25422.0,27.6
+Datsun,280ZX,Datsun 280ZX,14,hatchback,1978,1983,15044.0,130.5
+Lamborghini,Murcielago,Lamborghini Murcielago,14,convertible,2002,2008,183721.0,128.9
+Buick,Special,Buick Special,14,other,1938,1956,22476.0,280.4
+Ford,F-1,Ford F-1,14,truck,1948,1952,37905.0,284.6
+BMW,Z4 M,BMW Z4 M,14,convertible,2006,2008,30639.0,94.7
+Lexus,LX,Lexus LX,13,suv,2015,2020,84431.0,52.8
+Mercedes-Benz,420-Class,Mercedes-Benz 420-Class,13,sedan,1986,1991,10994.0,220.2
+Suzuki,Aerio,Suzuki Aerio,13,hatchback,2002,2006,3453.0,71.4
+McLaren,675LT,McLaren 675LT,13,convertible,2016,2016,238085.0,247.5
+Chevrolet,Corvair,Chevrolet Corvair,13,other,1960,1966,11985.0,171.8
+Chrysler,TC,Chrysler TC,13,convertible,1989,1991,7880.0,296.4
+Jaguar,XF Sportbrake,Jaguar XF Sportbrake,12,wagon,2018,2020,52182.0,334.2
+Cadillac,Brougham,Cadillac Brougham,12,sedan,1987,1992,10138.0,137.2
+Oldsmobile,Toronado,Oldsmobile Toronado,12,coupe,1966,1991,12798.0,386.8
+Porsche,914,Porsche 914,12,coupe,1970,1976,49009.0,246.1
+Mercedes-Benz,500-Class,Mercedes-Benz 500-Class,12,sedan,1935,1993,184530.0,190.0
+Mercury,Marauder,Mercury Marauder,12,sedan,2003,2004,15350.0,67.4
+Lexus,LS 500h,Lexus LS 500h,12,sedan,2018,2019,67038.0,42.9
+Saturn,Relay,Saturn Relay,12,minivan,2005,2006,3732.0,74.2
+Plymouth,Neon,Plymouth Neon,12,sedan,1997,2001,2940.0,64.8
+Pontiac,Catalina,Pontiac Catalina,12,coupe,1959,1976,29333.0,176.8
+Saturn,VUE Hybrid,Saturn VUE Hybrid,12,suv,2008,2009,5600.0,48.8
+Volvo,XC,Volvo XC,12,wagon,2002,2002,4674.0,286.2
+Ferrari,308,Ferrari 308,12,convertible,1976,1984,121315.0,196.0
+Lincoln,Mark VIII,Lincoln Mark VIII,12,coupe,1994,1998,6343.0,80.7
+Hyundai,Kona Electric,Hyundai Kona Electric,12,suv,2019,2020,35115.0,39.1
+Ferrari,550,Ferrari 550,12,coupe,1998,2001,222057.0,236.2
+Volvo,V40,Volvo V40,11,wagon,1997,2004,4317.0,236.3
+Nissan,Truck,Nissan Truck,11,truck,1986,1997,4288.0,56.2
+Land Rover,Discovery Series II,Land Rover Discovery Series II,11,suv,1999,2002,7462.0,209.0
+Plymouth,Road Runner,Plymouth Road Runner,11,coupe,1968,1971,103534.0,226.1
+Lotus,Esprit,Lotus Esprit,11,coupe,1990,2004,43999.0,189.0
+INFINITI,EX37,INFINITI EX37,11,suv,2013,2013,14781.0,58.9
+Audi,S4 Avant,Audi S4 Avant,11,wagon,2001,2008,14171.0,147.9
+Audi,RS 6,Audi RS 6,11,sedan,2003,2003,17570.0,172.1
+Audi,Q5 Hybrid,Audi Q5 Hybrid,11,suv,2013,2014,17743.0,55.0
+Rolls-Royce,Corniche,Rolls-Royce Corniche,11,convertible,1973,2001,104245.0,139.5
+Chrysler,New Yorker,Chrysler New Yorker,11,sedan,1948,1994,5757.0,220.3
+Ferrari,Superamerica,Ferrari Superamerica,11,convertible,2005,2005,326198.0,305.9
+Saturn,L300,Saturn L300,11,sedan,2004,2005,3186.0,266.3
+GMC,C/K 2500 Series,GMC C/K 2500 Series,11,truck,1971,2000,17852.0,235.6
+Buick,Reatta,Buick Reatta,11,convertible,1988,1991,7419.0,526.6
+INFINITI,G20,INFINITI G20,11,sedan,1999,2002,3184.0,34.6
+Mercedes-Benz,560-Class,Mercedes-Benz 560-Class,11,sedan,1986,1991,30942.0,77.0
+Porsche,912,Porsche 912,11,coupe,1966,1976,67212.0,251.8
+Porsche,968,Porsche 968,11,convertible,1992,1995,19648.0,106.2
+Chrysler,Prowler,Chrysler Prowler,10,convertible,2001,2002,35709.0,421.2
+Dodge,Ramcharger,Dodge Ramcharger,10,suv,1981,1992,18514.0,139.6
+Aston Martin,V12 Vantage,Aston Martin V12 Vantage,10,coupe,2015,2017,140687.0,51.3
+Dodge,Sprinter Passenger,Dodge Sprinter Passenger,10,van,2003,2008,13547.0,82.0
+Suzuki,Reno,Suzuki Reno,10,hatchback,2006,2008,3665.0,168.4
+Volkswagen,Super Beetle,Volkswagen Super Beetle,10,hatchback,1971,1979,14928.0,283.9
+Ford,Contour,Ford Contour,10,sedan,1996,2000,2858.0,52.8
+Pontiac,G3,Pontiac G3,10,hatchback,2009,2009,4211.0,119.1
+Mercury,Marquis,Mercury Marquis,10,sedan,1969,1978,12727.0,140.4
+Saab,900,Saab 900,10,convertible,1988,1997,4637.0,291.2
+Ford,Econoline Cargo,Ford Econoline Cargo,10,van,1999,2012,16509.0,128.4
+BMW,Z8,BMW Z8,10,convertible,2000,2003,207315.0,174.1
+Bentley,Azure,Bentley Azure,10,convertible,1996,2009,69926.0,169.1
+Toyota,T100,Toyota T100,10,truck,1993,1997,6505.0,63.6
+Mercedes-Benz,280,Mercedes-Benz 280,10,sedan,1969,1976,43961.0,219.0
+Audi,TT RS,Audi TT RS,10,coupe,2013,2020,58675.0,72.3
+Cadillac,CTS-V Wagon,Cadillac CTS-V Wagon,10,wagon,2011,2014,55048.0,57.2
+Isuzu,i-Series,Isuzu i-Series,10,truck,2006,2008,5740.0,112.2
+Chrysler,LHS,Chrysler LHS,10,sedan,1995,2001,3292.0,176.9
+Chevrolet,Chevy Van,Chevrolet Chevy Van,9,van,1966,1998,24499.0,227.7
+Mercedes-Benz,190-Class,Mercedes-Benz 190-Class,9,sedan,1959,1993,58663.0,278.2
+Lincoln,Blackwood,Lincoln Blackwood,9,truck,2002,2002,11645.0,86.6
+Plymouth,Belvedere,Plymouth Belvedere,9,sedan,1954,1966,59481.0,216.4
+Chevrolet,Apache,Chevrolet Apache,9,other,1957,1959,31769.0,259.7
+Oldsmobile,Delta 88,Oldsmobile Delta 88,9,convertible,1966,1986,15992.0,194.3
+Maserati,GranSport,Maserati GranSport,9,coupe,2005,2006,25038.0,517.0
+Volkswagen,Cabrio,Volkswagen Cabrio,9,convertible,1998,2002,3707.0,57.6
+Lexus,LC Hybrid,Lexus LC Hybrid,9,coupe,2018,2020,76562.0,30.0
+Plymouth,GTX,Plymouth GTX,9,coupe,1968,1971,82777.0,377.6
+Maybach,57,Maybach 57,9,sedan,2004,2008,57400.0,251.4
+Suzuki,Vitara,Suzuki Vitara,9,suv,2000,2004,4107.0,33.1
+Dodge,RAM 150,Dodge RAM 150,9,truck,1985,1990,8797.0,202.6
+Mazda,MAZDASPEED6,Mazda MAZDASPEED6,9,sedan,2006,2007,6953.0,97.0
+Dodge,RAM 4500 Chassis ,Dodge RAM 4500 Chassis,9,truck,2008,2010,22177.0,115.1
+Mercury,Milan Hybrid,Mercury Milan Hybrid,9,sedan,2010,2011,7184.0,65.0
+Chevrolet,Silverado Classic 1500HD,Chevrolet Silverado Classic 1500HD,8,truck,2007,2007,13434.0,135.8
+Chevrolet,Nomad,Chevrolet Nomad,8,wagon,1955,1957,95361.0,246.4
+INFINITI,FX50,INFINITI FX50,8,suv,2009,2013,19025.0,83.1
+Jeep,CJ-8,Jeep CJ-8,8,suv,1981,1984,28177.0,69.5
+Mazda,Protege5,Mazda Protege5,8,wagon,2002,2003,4460.0,130.5
+Aston Martin,V12 Vanquish,Aston Martin V12 Vanquish,8,coupe,2003,2006,74871.0,285.5
+GMC,Sierra,GMC Sierra,8,truck,1973,1999,14392.0,278.8
+GMC,Safari Cargo,GMC Safari Cargo,8,van,2000,2005,7083.0,81.5
+Ford,Galaxie,Ford Galaxie,8,other,1959,1963,38921.0,340.6
+Sunbeam,Tiger,Sunbeam Tiger,8,coupe,1965,1967,88348.0,209.6
+Buick,Super,Buick Super,8,other,1940,1958,32722.0,65.1
+Audi,RS 4,Audi RS 4,8,sedan,2007,2008,29282.0,202.5
+Oldsmobile,Eighty-Eight,Oldsmobile Eighty-Eight,8,sedan,1996,1999,3453.0,69.0
+Acura,Integra,Acura Integra,8,coupe,1993,2001,9659.0,58.2
+Suzuki,Verona,Suzuki Verona,8,sedan,2004,2005,4080.0,198.1
+Lexus,SC 400,Lexus SC 400,8,coupe,1993,1998,11128.0,225.0
+BMW,ActiveHybrid 3,BMW ActiveHybrid 3,8,sedan,2013,2015,14348.0,91.4
+Mitsubishi,Diamante,Mitsubishi Diamante,8,sedan,2001,2004,4028.0,257.2
+Buick,Electra,Buick Electra,8,other,1960,1990,12423.0,91.1
+Oldsmobile,Ninety-Eight,Oldsmobile Ninety-Eight,7,sedan,1951,1994,9391.0,339.0
+Volvo,S60 R,Volvo S60 R,7,sedan,2004,2006,5127.0,442.1
+AMC,Rambler American,AMC Rambler American,7,sedan,1964,1966,17141.0,139.4
+Land Rover,Series III,Land Rover Series III,7,suv,1971,1978,38363.0,314.0
+Lexus,LX 450,Lexus LX 450,7,suv,1996,1997,18845.0,179.6
+Oldsmobile,Eighty-Eight Royale,Oldsmobile Eighty-Eight Royale,7,sedan,1992,1995,2755.0,78.4
+Chrysler,Cirrus,Chrysler Cirrus,7,sedan,1995,2000,3346.0,182.7
+Saab,9-2X,Saab 9-2X,7,wagon,2005,2006,6136.0,183.4
+Lincoln,Capri,Lincoln Capri,7,sedan,1952,1956,23752.0,271.3
+Plymouth,Grand Voyager,Plymouth Grand Voyager,7,van,1997,2000,2239.0,58.3
+Ford,Customline,Ford Customline,7,sedan,1953,1956,17411.0,251.0
+Dodge,Polara,Dodge Polara,7,other,1963,1967,23898.0,474.1
+Chevrolet,Master Deluxe,Chevrolet Master Deluxe,7,coupe,1938,1941,24126.0,389.3
+Honda,Civic del Sol,Honda Civic del Sol,7,coupe,1993,1996,4822.0,89.1
+Dodge,RAM 250,Dodge RAM 250,7,truck,1989,1993,21037.0,91.4
+Lexus,GS 460,Lexus GS 460,7,sedan,2008,2008,9754.0,62.7
+BMW,ActiveHybrid 7,BMW ActiveHybrid 7,7,sedan,2011,2014,17623.0,77.4
+Porsche,924,Porsche 924,6,coupe,1977,1987,163978.0,147.0
+GMC,Sierra 1500 Hybrid,GMC Sierra 1500 Hybrid,6,truck,2009,2012,14034.0,21.2
+Bentley,Continental R,Bentley Continental R,6,coupe,1991,2001,94438.0,100.8
+Toyota,MR2,Toyota MR2,6,coupe,1985,1993,14366.0,64.8
+Ford,LTD,Ford LTD,6,sedan,1967,1978,11238.0,83.8
+Isuzu,Rodeo Sport,Isuzu Rodeo Sport,6,convertible,2001,2002,4830.0,104.8
+Willys,Coupe,Willys Coupe,6,other,1941,1941,57415.0,509.3
+Ferrari,456M,Ferrari 456M,6,coupe,1999,2001,74264.0,164.5
+Kia,Sephia,Kia Sephia,6,sedan,2000,2001,2134.0,49.7
+Land Rover,Freelander,Land Rover Freelander,6,suv,2002,2005,7863.0,301.2
+Cadillac,XLR-V,Cadillac XLR-V,6,convertible,2006,2009,51296.0,259.8
+Ferrari,348,Ferrari 348,6,coupe,1992,1995,65298.0,98.3
+Lexus,LFA,Lexus LFA,6,coupe,2012,2012,603250.0,207.8
+Mercury,Comet,Mercury Comet,6,other,1960,1964,18445.0,398.0
+Chrysler,Imperial,Chrysler Imperial,6,sedan,1958,1993,28056.0,256.2
+MG,MGB Roadster,MG MGB Roadster,6,convertible,1977,1979,10890.0,203.8
+Plymouth,Duster,Plymouth Duster,6,coupe,1970,1973,33981.0,163.5
+GMC,C/K 3500 Series,GMC C/K 3500 Series,6,truck,1979,2000,7604.0,55.0
+Volkswagen,Phaeton,Volkswagen Phaeton,6,sedan,2004,2004,11939.0,415.0
+Volkswagen,GLI,Volkswagen GLI,6,sedan,2008,2009,7864.0,28.7
+Mercury,Tracer,Mercury Tracer,6,sedan,1993,1999,2127.0,345.0
+Mercedes-Benz,240,Mercedes-Benz 240,6,sedan,1982,1983,8828.0,147.2
+Chevrolet,3600,Chevrolet 3600,5,truck,1949,1957,28062.0,366.6
+Dodge,Super Bee,Dodge Super Bee,5,coupe,1969,1970,56560.0,454.8
+Porsche,Panamera Hybrid,Porsche Panamera Hybrid,5,sedan,2012,2013,27590.0,38.8
+Kia,Niro EV,Kia Niro EV,5,suv,2019,2020,35605.0,52.8
+Chevrolet,Sportvan,Chevrolet Sportvan,5,van,1983,1995,2589.0,899.8
+Lexus,GS 400,Lexus GS 400,5,sedan,1998,2000,5334.0,42.2
+Pontiac,Tempest,Pontiac Tempest,5,other,1962,1967,19212.0,106.8
+Rolls-Royce,Phantom Coupe,Rolls-Royce Phantom Coupe,5,coupe,2009,2014,219147.0,20.6
+Lexus,LS,Lexus LS,5,sedan,2020,2020,78386.0,37.4
+Volkswagen,Touareg Hybrid,Volkswagen Touareg Hybrid,5,suv,2011,2013,14364.0,63.8
+Chevrolet,150,Chevrolet 150,5,other,1955,1957,72576.0,312.8
+Hummer,H1 Alpha,Hummer H1 Alpha,5,suv,2006,2006,178945.0,113.6
+Plymouth,Satellite,Plymouth Satellite,5,other,1965,1974,37158.0,568.6
+Plymouth,Deluxe,Plymouth Deluxe,5,other,1938,1947,22358.0,359.2
+Lincoln,Mark VII,Lincoln Mark VII,5,coupe,1986,1990,11193.0,223.4
+Datsun,280Z,Datsun 280Z,5,coupe,1975,1978,30137.0,246.8
+Lexus,LS 600h L,Lexus LS 600h L,5,sedan,2008,2014,26987.0,145.6
+Bentley,Turbo R,Bentley Turbo R,5,other,1987,1991,23271.0,325.6
+Pontiac,Chieftain,Pontiac Chieftain,5,sedan,1950,1957,23178.0,197.6
+Ford,Focus SVT,Ford Focus SVT,5,hatchback,2003,2004,4146.0,74.0
+Plymouth,Voyager,Plymouth Voyager,5,minivan,1998,2000,2699.0,191.8
+Chevrolet,R/V 10,Chevrolet R/V 10,5,other,1987,1987,20510.0,160.6
+BMW,ActiveHybrid 5,BMW ActiveHybrid 5,5,sedan,2012,2015,15593.0,114.0
+BMW,2002,BMW 2002,5,coupe,1972,1975,39648.0,74.0
+GMC,Sierra 3500HD Chassis,GMC Sierra 3500HD Chassis,5,truck,2015,2019,44276.0,132.0
+Triumph,Spitfire,Triumph Spitfire,5,convertible,1972,1979,8877.0,62.2
+Buick,Gran Sport,Buick Gran Sport,5,coupe,1967,1972,38535.0,276.6
+INFINITI,M35h,INFINITI M35h,5,sedan,2012,2013,13993.0,62.8
+Tesla,Model Y,Tesla Model Y,5,suv,2020,2020,64293.0,27.0
+Saab,9-4X,Saab 9-4X,5,suv,2011,2011,14871.0,237.6
+Jeep,Wagoneer,Jeep Wagoneer,4,suv,1977,1986,25449.0,178.8
+Acura,Legend,Acura Legend,4,coupe,1989,1994,8972.0,54.8
+Kia,K5,Kia K5,4,sedan,2021,2021,24032.0,52.8
+Volvo,960,Volvo 960,4,sedan,1997,1997,3572.0,200.5
+DeTomaso,Pantera,DeTomaso Pantera,4,coupe,1972,1983,177348.0,100.5
+Ford,LTD Crown Victoria,Ford LTD Crown Victoria,4,sedan,1984,1990,5997.0,103.0
+Mazda,Millenia,Mazda Millenia,4,sedan,1999,2002,3706.0,31.2
+Ford,Transit Crew,Ford Transit Crew,4,other,2020,2020,39566.0,22.5
+Mercedes-Benz,400-Class,Mercedes-Benz 400-Class,4,sedan,1992,1993,5420.0,311.8
+Willys,Jeep Wagon,Willys Jeep Wagon,4,other,1948,1962,13484.0,190.8
+Land Rover,Range Rover Hybrid Plug-in,Land Rover Range Rover Hybrid Plug-in,4,suv,2020,2020,98444.0,40.2
+Porsche,918 Spyder,Porsche 918 Spyder,4,convertible,2015,2015,1349175.0,125.5
+Porsche,Carrera GT,Porsche Carrera GT,4,convertible,2005,2005,809720.0,340.5
+Pontiac,Grand Ville,Pontiac Grand Ville,4,convertible,1973,1975,18698.0,252.0
+Mercedes-Benz,220,Mercedes-Benz 220,4,sedan,1959,1972,82336.0,224.0
+Maserati,Spyder,Maserati Spyder,4,convertible,2003,2005,23947.0,80.0
+INFINITI,J30,INFINITI J30,4,sedan,1993,1997,2699.0,255.2
+Mercury,Eight,Mercury Eight,4,coupe,1947,1950,48349.0,236.5
+GMC,R/V 1500 Series,GMC R/V 1500 Series,4,truck,1987,1987,25236.0,417.2
+Ford,Model B,Ford Model B,4,sedan,1932,1932,64271.0,226.5
+Ford,Classic Pickup,Ford Classic Pickup,4,other,1941,1947,33119.0,525.2
+Ford,Crestline,Ford Crestline,4,coupe,1953,1954,24470.0,362.5
+Lincoln,Mark VI,Lincoln Mark VI,4,sedan,1983,1983,10907.0,28.8
+Honda,CR-V Hybrid,Honda CR-V Hybrid,4,suv,2020,2020,35890.0,23.8
+Geo,Prizm,Geo Prizm,4,sedan,1993,1997,2843.0,40.2
+Honda,Accord Hybrid Plug-In ,Honda Accord Hybrid Plug-In,4,sedan,2014,2014,13688.0,53.5
+Pontiac,Can Am,Pontiac Can Am,4,other,1977,1977,38349.0,71.8
+Chevrolet,Master,Chevrolet Master,4,other,1934,1938,34472.0,258.5
+Dodge,Neon SRT-4,Dodge Neon SRT-4,4,sedan,2004,2005,12870.0,134.0
+Austin-Healey,3000,Austin-Healey 3000,4,convertible,1960,1966,69699.0,266.2
+Saab,9-5 SportCombi,Saab 9-5 SportCombi,4,wagon,2008,2009,4848.0,32.8
+Subaru,SVX,Subaru SVX,4,coupe,1992,1997,7593.0,163.8
+MG,MGA,MG MGA,4,convertible,1957,1961,34471.0,140.2
+Lotus,Exige,Lotus Exige,4,coupe,2007,2012,72943.0,431.5
+Ferrari,512TR,Ferrari 512TR,4,coupe,1992,1992,218970.0,245.5
+Cadillac,Catera,Cadillac Catera,4,sedan,1999,2001,3866.0,74.0
+Nissan,Murano Hybrid,Nissan Murano Hybrid,4,suv,2016,2016,19643.0,79.0
+Chevrolet,C/K 30,Chevrolet C/K 30,4,truck,1966,1986,14211.0,316.5
+Suzuki,Esteem,Suzuki Esteem,4,wagon,1999,2001,2512.0,79.5
+International Harvester,Scout,International Harvester Scout,4,suv,1967,1979,30546.0,41.5
+Jaguar,E-TYPE,Jaguar E-TYPE,4,convertible,1964,1969,135800.0,91.5
+Jaguar,S-TYPE R,Jaguar S-TYPE R,4,sedan,2003,2003,14840.0,107.5
+Isuzu,Axiom,Isuzu Axiom,4,suv,2002,2003,3810.0,233.2
+Isuzu,Hombre,Isuzu Hombre,4,truck,1996,2000,3237.0,61.8
+AMC,AMX,AMC AMX,4,coupe,1968,1970,36472.0,382.2
+Oldsmobile,Achieva,Oldsmobile Achieva,4,sedan,1994,1997,3388.0,273.0
+Oldsmobile,Custom Cruiser,Oldsmobile Custom Cruiser,4,wagon,1984,1992,13716.0,80.8
+Oldsmobile,Cutlass Ciera,Oldsmobile Cutlass Ciera,4,wagon,1988,1991,3084.0,387.8
+Audi,Cabriolet,Audi Cabriolet,4,convertible,1994,1998,6195.0,154.5
+Audi,A6 Allroad,Audi A6 Allroad,4,sedan,2020,2020,65096.0,86.0
+Aston Martin,Virage,Aston Martin Virage,4,coupe,1991,2012,78696.0,198.2
+Volkswagen,Thing,Volkswagen Thing,4,other,1970,1974,17622.0,230.8
+Alfa Romeo,Giulietta,Alfa Romeo Giulietta,3,sedan,1958,1961,74832.0,478.0
+Volkswagen,Vanagon,Volkswagen Vanagon,3,van,1985,1987,35630.0,53.0
+Volkswagen,Cabriolet,Volkswagen Cabriolet,3,convertible,1986,1993,8829.0,27.3
+Alfa Romeo,164,Alfa Romeo 164,3,sedan,1991,1994,10126.0,213.7
+Willys,Jeepster,Willys Jeepster,3,other,1948,1950,32631.0,185.0
+Oldsmobile,88,Oldsmobile 88,3,other,1949,1954,16638.0,113.0
+Cadillac,STS-V,Cadillac STS-V,3,sedan,2006,2007,12680.0,46.7
+Oldsmobile,Ciera,Oldsmobile Ciera,3,sedan,1995,1996,2428.0,40.0
+Nash,Metropolitan,Nash Metropolitan,3,other,1954,1959,18582.0,486.3
+Ferrari,F8 Tributo,Ferrari F8 Tributo,3,coupe,2020,2020,346565.0,28.0
+Ford,Country Squire,Ford Country Squire,3,wagon,1951,1955,42662.0,503.0
+Ferrari,Mondial,Ferrari Mondial,3,coupe,1982,1990,46067.0,225.7
+Chevrolet,Beretta,Chevrolet Beretta,3,coupe,1995,1996,4137.0,494.3
+Rolls-Royce,Silver Cloud,Rolls-Royce Silver Cloud,3,sedan,1959,1963,166950.0,265.3
+Volvo,940,Volvo 940,3,sedan,1992,1994,4294.0,100.7
+Volvo,850,Volvo 850,3,sedan,1994,1996,3668.0,130.0
+MG,Midget,MG Midget,3,convertible,1962,1978,11997.0,302.0
+Chrysler,Newport,Chrysler Newport,3,other,1963,1966,12499.0,451.0
+Ford,Bronco II,Ford Bronco II,3,suv,1984,1990,9757.0,110.7
+Ford,Aerostar,Ford Aerostar,3,minivan,1994,1996,3159.0,407.3
+Cadillac,CT4,Cadillac CT4,3,sedan,2020,2020,40473.0,69.0
+Chevrolet,Corsica,Chevrolet Corsica,3,sedan,1989,1996,1856.0,124.3
+Mercury,Capri,Mercury Capri,3,convertible,1991,1994,6930.0,343.3
+Mercury,Montclair,Mercury Montclair,3,other,1955,1957,15633.0,302.0
+Ford,F-450,Ford F-450,3,truck,1988,1991,10298.0,138.0
+Mercury,Park Lane,Mercury Park Lane,3,other,1966,1968,17298.0,548.3
+Mercury,Mystique,Mercury Mystique,3,sedan,1999,2000,1550.0,22.0
+Plymouth,Valiant,Plymouth Valiant,3,other,1964,1972,10265.0,914.7
+Plymouth,Scamp,Plymouth Scamp,3,coupe,1972,1976,19495.0,361.0
+GMC,Caballero,GMC Caballero,3,other,1983,1986,9695.0,311.3
+Dodge,Diplomat,Dodge Diplomat,3,sedan,1977,1987,7998.0,87.3
+Pontiac,Le Mans,Pontiac Le Mans,3,coupe,1966,1970,35498.0,96.0
+Pontiac,Star Chief,Pontiac Star Chief,3,sedan,1954,1955,36730.0,661.3
+Bentley,Brooklands,Bentley Brooklands,3,other,1997,2009,77545.0,260.0
+Isuzu,Amigo,Isuzu Amigo,3,convertible,1998,1999,6322.0,69.0
+Lotus,Elan,Lotus Elan,3,coupe,1971,1991,21816.0,300.3
+AMC,Javelin,AMC Javelin,3,coupe,1969,1974,32815.0,47.0
+Rolls-Royce,Silver Seraph,Rolls-Royce Silver Seraph,3,sedan,1999,1999,37966.0,72.3
+Chevrolet,Styleline Deluxe,Chevrolet Styleline Deluxe,3,coupe,1949,1952,23497.0,178.3
+BMW,1M,BMW 1M,3,coupe,2011,2011,64252.0,280.0
+McLaren,Senna,McLaren Senna,3,coupe,2019,2019,1174593.0,98.7
+Dodge,RAM 50 Pickup,Dodge RAM 50 Pickup,3,truck,1979,1992,15648.0,171.7
+Ford,Transit Connect Electric,Ford Transit Connect Electric,3,van,2012,2012,57213.0,642.0
+Ford,Victoria,Ford Victoria,3,other,1932,1951,33830.0,312.7
+Ford,Maverick,Ford Maverick,3,coupe,1971,1974,34630.0,383.7
+INFINITI,Q70 Hybrid,INFINITI Q70 Hybrid,3,sedan,2016,2016,25312.0,123.3
+MG,TD,MG TD,3,convertible,1951,1953,29133.0,133.7
+Rolls-Royce,Silver Shadow II,Rolls-Royce Silver Shadow II,3,other,1978,1979,23744.0,223.0
+Rolls-Royce,Silver Shadow,Rolls-Royce Silver Shadow,3,sedan,1969,1979,23932.0,74.0
+Jeep,Comanche,Jeep Comanche,3,truck,1987,1989,5465.0,301.7
+Lamborghini,Countach,Lamborghini Countach,3,coupe,1988,1989,230883.0,71.7
+Lamborghini,Diablo,Lamborghini Diablo,3,coupe,1998,2001,278248.0,228.3
+VPG,MV-1,VPG MV-1,3,van,2012,2014,22239.0,92.0
+Lexus,SC 300,Lexus SC 300,3,coupe,1993,1995,10583.0,125.7
+Nissan,Skyline,Nissan Skyline,2,coupe,1977,1994,18992.0,59.5
+Willys,Pickup,Willys Pickup,2,other,1960,1961,26472.0,119.0
+Oldsmobile,Cutlass Calais,Oldsmobile Cutlass Calais,2,coupe,1983,1984,33448.0,38.0
+Volkswagen,Type 2,Volkswagen Type 2,2,van,1969,1979,29495.0,38.0
+Land Rover,Series IIA,Land Rover Series IIA,2,other,1965,1968,33448.0,437.5
+Ferrari,512 BBi,Ferrari 512 BBi,2,other,1982,1983,279925.0,321.5
+Nissan,Cedric,Nissan Cedric,2,sedan,1993,1994,5995.0,212.5
+Ford,Courier,Ford Courier,2,van,1954,1976,15998.0,230.5
+Chevrolet,Master Eagle,Chevrolet Master Eagle,2,coupe,1933,1933,30239.0,142.0
+Studebaker,Lark,Studebaker Lark,2,convertible,1960,1963,24495.0,255.5
+Chevrolet,Delray,Chevrolet Delray,2,coupe,1958,1958,32198.0,394.5
+Oldsmobile,Regency,Oldsmobile Regency,2,sedan,1997,1997,2250.0,27.5
+Ferrari,365,Ferrari 365,2,coupe,1970,1972,279900.0,230.5
+Ferrari,365 GTC/4,Ferrari 365 GTC/4,2,coupe,1972,1972,394925.0,937.5
+Ferrari,LaFerrari,Ferrari LaFerrari,2,coupe,2014,2015,2744425.0,143.5
+Ferrari,Enzo,Ferrari Enzo,2,coupe,2003,2003,3247498.0,222.5
+Packard,Super Eight,Packard Super Eight,2,other,1948,1950,13200.0,231.0
+Dodge,Wayfarer,Dodge Wayfarer,2,other,1949,1949,15439.0,72.5
+Nissan,Silvia,Nissan Silvia,2,coupe,1989,1991,22497.0,28.5
+Dodge,Rampage,Dodge Rampage,2,coupe,1982,1982,5474.0,137.5
+Sunbeam,Alpine,Sunbeam Alpine,2,convertible,1962,1966,9198.0,215.0
+Pininfarina,Azzurra,Pininfarina Azzurra,2,convertible,1983,1984,20745.0,603.5
+Eagle,Talon,Eagle Talon,2,hatchback,1992,1993,13544.0,211.5
+Bentley,Eight,Bentley Eight,2,other,1987,1988,15138.0,172.0
+Bugatti,Veyron,Bugatti Veyron,2,coupe,2008,2008,1099998.0,43.5
+Bentley,Bentayga Hybrid,Bentley Bentayga Hybrid,2,suv,2020,2020,199500.0,85.5
+Chevrolet,Metro,Chevrolet Metro,2,hatchback,1998,2000,1992.0,9.0
+Studebaker,Champ,Studebaker Champ,2,other,1962,1962,11998.0,430.5
+Shelby,Series 1,Shelby Series 1,2,convertible,1999,1999,129950.0,422.5
+Chevrolet,R/V 3500,Chevrolet R/V 3500,2,truck,1990,1991,10997.0,43.5
+Chevrolet,R/V 30,Chevrolet R/V 30,2,other,1987,1987,37730.0,349.0
+Studebaker,Champion,Studebaker Champion,2,other,1950,1953,53445.0,239.0
+Studebaker,Commander,Studebaker Commander,2,other,1949,1953,19888.0,36.0
+Chevrolet,Express Chassis,Chevrolet Express Chassis,2,van,2020,2020,43675.0,12.0
+Dodge,Power Wagon,Dodge Power Wagon,2,truck,1952,1953,16748.0,175.5
+Ford,Explorer Hybrid,Ford Explorer Hybrid,2,suv,2020,2020,47155.0,101.5
+Ford,Pinto,Ford Pinto,2,other,1973,1976,10575.0,54.5
+Ford,Econoline Pickup,Ford Econoline Pickup,2,truck,1961,1965,22740.0,191.0
+Ford,Ranger Chassis,Ford Ranger Chassis,2,truck,2019,2019,64398.0,157.0
+Chevrolet,Lumina Minivan,Chevrolet Lumina Minivan,2,van,1992,1996,1998.0,9.5
+Toyota,Cressida,Toyota Cressida,2,sedan,1986,1989,12490.0,480.0
+Pontiac,Deluxe,Pontiac Deluxe,2,other,1938,1940,13425.0,67.0
+Ford,Ranch Wagon,Ford Ranch Wagon,2,other,1955,1957,33495.0,336.5
+Oldsmobile,Starfire,Oldsmobile Starfire,2,convertible,1961,1963,29410.0,230.0
+Oldsmobile,Super 88,Oldsmobile Super 88,2,other,1957,1959,37900.0,76.5
+Oldsmobile,Vista Cruiser,Oldsmobile Vista Cruiser,2,wagon,1965,1971,20350.0,286.0
+Nissan,240SX,Nissan 240SX,2,coupe,1991,1992,15249.0,87.0
+Ford,Aspire,Ford Aspire,2,hatchback,1996,1997,2748.0,75.0
+Pontiac,Trans Sport,Pontiac Trans Sport,2,van,1995,1997,2896.0,17.0
+BMW,Isetta,BMW Isetta,2,hatchback,1957,1958,33248.0,189.5
+Toyota,Paseo,Toyota Paseo,2,convertible,1993,1997,4742.0,124.5
+Mercedes-Benz,250,Mercedes-Benz 250,2,convertible,1966,1967,58450.0,561.0
+Dodge,D-Series,Dodge D-Series,2,truck,1970,1979,25248.0,262.5
+GMC,S-15,GMC S-15,2,truck,1985,1986,4998.0,188.5
+GMC,Rally Wagon,GMC Rally Wagon,2,van,1985,1993,2985.0,384.5
+Honda,Civic CRX,Honda Civic CRX,2,hatchback,1987,1991,6539.0,21.0
+INFINITI,M30,INFINITI M30,2,convertible,1991,1992,6449.0,323.0
+Toyota,Tercel,Toyota Tercel,2,sedan,1994,1996,2664.0,19.0
+Triumph,TR3A,Triumph TR3A,2,convertible,1959,1960,19508.0,73.5
+Triumph,TR4A,Triumph TR4A,2,other,1965,1965,31445.0,145.5
+GMC,Sierra C/K 1500,GMC Sierra C/K 1500,2,truck,1995,1998,18427.0,113.0
+GMC,Sierra C3,GMC Sierra C3,2,truck,2001,2001,11390.0,33.0
+GMC,Sprint,GMC Sprint,2,truck,1971,1972,16198.0,454.5
+GMC,Typhoon,GMC Typhoon,2,suv,1992,1993,22383.0,247.0
+GMC,Vandura,GMC Vandura,2,van,1989,1995,7672.0,111.0
+Mazda,MAZDASPEED MX-5 Miata,Mazda MAZDASPEED MX-5 Miata,2,convertible,2004,2004,12226.0,22.5
+Chevrolet,Special Deluxe,Chevrolet Special Deluxe,2,other,1941,1941,35948.0,245.0
+Datsun,510,Datsun 510,2,sedan,1971,1971,29500.0,1213.0
+DeLorean,DMC-12,DeLorean DMC-12,2,coupe,1981,1983,49898.0,23.0
+Dodge,600,Dodge 600,2,sedan,1985,1986,9799.0,225.5
+Chrysler,Royal,Chrysler Royal,2,sedan,1937,1937,29495.0,284.0
+Pontiac,Streamliner,Pontiac Streamliner,2,wagon,1947,1947,87450.0,714.5
+Pontiac,Sunbird,Pontiac Sunbird,2,convertible,1992,1993,3848.0,466.0
+McLaren,P1,McLaren P1,2,coupe,2014,2015,1549500.0,312.0
+Isuzu,Pickup,Isuzu Pickup,2,truck,1983,1995,2748.0,52.0
+Lotus,Elite,Lotus Elite,2,coupe,1960,1976,52900.0,140.5
+Hudson,Hornet,Hudson Hornet,2,other,1951,1953,49700.0,66.0
+MG,TC,MG TC,2,convertible,1947,1949,39950.0,219.5
+Austin-Healey,Sprite,Austin-Healey Sprite,2,convertible,1961,1965,18400.0,166.5
+MG,TF,MG TF,2,convertible,1955,1955,40998.0,626.0
+Kaiser,Darrin,Kaiser Darrin,2,other,1954,1954,134450.0,417.5
+Chrysler,Conquest,Chrysler Conquest,2,coupe,1987,1989,11026.0,17.5
+Chevrolet,Silverado 3500 Chassis,Chevrolet Silverado 3500 Chassis,2,truck,2001,2001,13925.0,433.0
+Daewoo,Leganza,Daewoo Leganza,2,sedan,2001,2001,6005.0,796.0
+Rolls-Royce,Silver Spirit,Rolls-Royce Silver Spirit,2,sedan,1982,1989,23750.0,278.0
+Volvo,V70 R,Volvo V70 R,2,wagon,2004,2006,14750.0,169.5
+Alfa Romeo,8C Competizione,Alfa Romeo 8C Competizione,2,coupe,2008,2009,301948.0,262.5
+Willys,M38A1,Willys M38A1,1,suv,1965,1965,23977.0,64.0
+Allard,J2X,Allard J2X,1,convertible,1953,1953,65977.0,64.0
+Ariel,Atom,Ariel Atom,1,convertible,2006,2006,52500.0,265.0
+Aston Martin,Lagonda,Aston Martin Lagonda,1,sedan,1984,1984,70000.0,389.0
+Acura,SLX,Acura SLX,1,suv,1999,1999,2999.0,50.0
+Acura,Vigor,Acura Vigor,1,sedan,1993,1993,6500.0,12.0
+Alfa Romeo,1900,Alfa Romeo 1900,1,coupe,1957,1957,169900.0,281.0
+Alfa Romeo,GTV,Alfa Romeo GTV,1,other,1974,1974,45000.0,425.0
+Volvo,740,Volvo 740,1,sedan,1991,1991,5995.0,34.0
+Rolls-Royce,Park Ward,Rolls-Royce Park Ward,1,sedan,2001,2001,86500.0,10.0
+Rolls-Royce,Phantom VI,Rolls-Royce Phantom VI,1,other,1971,1971,195000.0,105.0
+Chevrolet,Sprint,Chevrolet Sprint,1,hatchback,1988,1988,17600.0,22.0
+Chevrolet,Standard,Chevrolet Standard,1,other,1936,1936,10995.0,12.0
+Chevrolet,Stylemaster,Chevrolet Stylemaster,1,other,1948,1948,24900.0,29.0
+Chevrolet,Superior,Chevrolet Superior,1,sedan,1926,1926,29995.0,145.0
+Rolls-Royce,Silver Dawn,Rolls-Royce Silver Dawn,1,other,1952,1952,59950.0,74.0
+Datsun,2000,Datsun 2000,1,convertible,1969,1969,40995.0,273.0
+Datsun,210,Datsun 210,1,sedan,1979,1979,6500.0,560.0
+Chrysler,Cordoba,Chrysler Cordoba,1,coupe,1982,1982,4999.0,347.0
+Rover,Mini,Rover Mini,1,hatchback,1993,1993,14500.0,224.0
+Saab,95,Saab 95,1,wagon,1968,1968,28700.0,279.0
+Saleen,S7 Twin Turbo,Saleen S7 Twin Turbo,1,coupe,2005,2005,799990.0,161.0
+Saturn,Aura Hybrid Green Line,Saturn Aura Hybrid Green Line,1,sedan,2007,2007,1600.0,32.0
+Saturn,ION Red Line,Saturn ION Red Line,1,coupe,2004,2004,3995.0,54.0
+DeSoto,Firedome,DeSoto Firedome,1,other,1955,1955,5900.0,242.0
+Dodge,400,Dodge 400,1,convertible,1983,1983,10000.0,308.0
+Dodge,Aries,Dodge Aries,1,coupe,1982,1982,4900.0,0.0
+Dodge,Colt,Dodge Colt,1,coupe,1994,1994,1899.0,8.0
+Chrysler,Saratoga,Chrysler Saratoga,1,sedan,1952,1952,24900.0,111.0
+Chrysler,Windsor,Chrysler Windsor,1,other,1956,1956,29995.0,18.0
+Clenet,Series III Asha,Clenet Series III Asha,1,convertible,1985,1985,49900.0,52.0
+Daewoo,Lanos,Daewoo Lanos,1,hatchback,2001,2001,1155.0,76.0
+Pontiac,Ventura,Pontiac Ventura,1,sedan,1972,1972,15900.0,6.0
+Porsche,550 Spyder,Porsche 550 Spyder,1,convertible,1955,1955,77870.0,282.0
+Porsche,959,Porsche 959,1,coupe,1988,1988,1425000.0,581.0
+Datsun,240Z,Datsun 240Z,1,coupe,1971,1971,75000.0,153.0
+Dodge,RAM 350,Dodge RAM 350,1,truck,1985,1985,9995.0,167.0
+Dodge,Durango Hybrid,Dodge Durango Hybrid,1,suv,2009,2009,4600.0,68.0
+Dodge,Luxury Liner,Dodge Luxury Liner,1,other,1941,1941,9950.0,336.0
+Dodge,Monaco,Dodge Monaco,1,sedan,1976,1976,14999.0,64.0
+Chevrolet,Panel Truck,Chevrolet Panel Truck,1,other,1951,1951,19995.0,210.0
+Chevrolet,R/V 20,Chevrolet R/V 20,1,other,1987,1987,19900.0,29.0
+Chevrolet,S-10 Blazer,Chevrolet S-10 Blazer,1,suv,1988,1988,29995.0,1.0
+Spyker,C8,Spyker C8,1,convertible,2010,2010,305500.0,463.0
+Studebaker,Dictator,Studebaker Dictator,1,other,1937,1937,59995.0,76.0
+Plymouth,Savoy,Plymouth Savoy,1,other,1964,1964,64995.0,722.0
+Plymouth,Superbird,Plymouth Superbird,1,coupe,1970,1970,225000.0,18.0
+Dodge,Omni,Dodge Omni,1,hatchback,1985,1985,13900.0,252.0
+Dodge,RAM 100,Dodge RAM 100,1,truck,1988,1988,14995.0,14.0
+Studebaker,Hawk,Studebaker Hawk,1,other,1960,1960,24995.0,51.0
+Chevrolet,Fleetline,Chevrolet Fleetline,1,other,1947,1947,30995.0,210.0
+Chevrolet,Fleetmaster,Chevrolet Fleetmaster,1,other,1948,1948,6500.0,453.0
+Chevrolet,Chevette,Chevrolet Chevette,1,hatchback,1984,1984,7500.0,197.0
+Chevrolet,Confederate,Chevrolet Confederate,1,coupe,1932,1932,29250.0,811.0
+Chevrolet,Deluxe,Chevrolet Deluxe,1,sedan,1951,1951,8500.0,41.0
+Plymouth,Breeze,Plymouth Breeze,1,sedan,2000,2000,2499.0,79.0
+Plymouth,Cambridge,Plymouth Cambridge,1,coupe,1951,1951,1800.0,407.0
+Plymouth,Champ,Plymouth Champ,1,hatchback,1981,1981,6995.0,36.0
+Plymouth,Concord,Plymouth Concord,1,other,1951,1951,12995.0,313.0
+Plymouth,Laser,Plymouth Laser,1,hatchback,1992,1992,15995.0,46.0
+Plymouth,P10,Plymouth P10,1,other,1940,1940,9500.0,14.0
+Plymouth,Plaza,Plymouth Plaza,1,sedan,1956,1956,6900.0,393.0
+Oldsmobile,Omega,Oldsmobile Omega,1,other,1978,1978,11000.0,78.0
+Opel,GT,Opel GT,1,coupe,1970,1970,10950.0,11.0
+Opel,Kadett,Opel Kadett,1,coupe,1965,1965,16995.0,38.0
+Packard,110,Packard 110,1,sedan,1941,1941,36995.0,40.0
+Packard,120,Packard 120,1,other,1937,1937,92995.0,776.0
+Packard,Caribbean,Packard Caribbean,1,other,1953,1953,134995.0,261.0
+Packard,Clipper,Packard Clipper,1,sedan,1955,1955,13500.0,51.0
+Pagani,Huayra,Pagani Huayra,1,coupe,2014,2014,2195000.0,105.0
+Plymouth,Acclaim,Plymouth Acclaim,1,sedan,1992,1992,995.0,7.0
+Chevrolet,Cameo Carrier,Chevrolet Cameo Carrier,1,other,1957,1957,65895.0,217.0
+Chevrolet,Celebrity,Chevrolet Celebrity,1,sedan,1986,1986,3395.0,55.0
+Chevrolet,3200,Chevrolet 3200,1,other,1958,1958,22495.0,771.0
+Chevrolet,AK Series,Chevrolet AK Series,1,truck,1941,1941,39988.0,677.0
+Oldsmobile,Dynamic 88,Oldsmobile Dynamic 88,1,coupe,1960,1960,12500.0,169.0
+Oldsmobile,Jetstar 88,Oldsmobile Jetstar 88,1,other,1964,1964,13900.0,8.0
+Oldsmobile,LSS,Oldsmobile LSS,1,sedan,1999,1999,3995.0,11.0
+Nissan,NX,Nissan NX,1,hatchback,1992,1992,6995.0,47.0
+Nissan,Patrol,Nissan Patrol,1,suv,1970,1970,5999.0,1681.0
+Dodge,Shadow,Dodge Shadow,1,hatchback,1994,1994,795.0,10.0
+Dodge,Spirit,Dodge Spirit,1,sedan,1992,1992,4890.0,296.0
+Edsel,Ranger,Edsel Ranger,1,other,1959,1959,5997.0,22.0
+FIAT,1100,FIAT 1100,1,sedan,1957,1957,17900.0,4.0
+Suzuki,Samurai,Suzuki Samurai,1,suv,1987,1987,13997.0,27.0
+Suzuki,Sidekick,Suzuki Sidekick,1,suv,1997,1997,5995.0,52.0
+Cadillac,LaSalle,Cadillac LaSalle,1,other,1940,1940,28970.0,40.0
+Cadillac,Series 61,Cadillac Series 61,1,wagon,1941,1941,89900.0,293.0
+Cadillac,Series 75,Cadillac Series 75,1,convertible,1937,1937,24900.0,223.0
+Cadillac,Sixty Special,Cadillac Sixty Special,1,sedan,1941,1941,49900.0,273.0
+Ferrari,Dino 246,Ferrari Dino 246,1,coupe,1973,1973,379900.0,553.0
+Ferrari,F12tdf,Ferrari F12tdf,1,coupe,2016,2016,985900.0,31.0
+Ferrari,250 GT,Ferrari 250 GT,1,other,1959,1959,1390000.0,335.0
+Ferrari,250 GTO,Ferrari 250 GTO,1,coupe,1964,1964,825000.0,104.0
+Ferrari,365 GTB/4,Ferrari 365 GTB/4,1,coupe,1973,1973,634900.0,335.0
+Ferrari,400i,Ferrari 400i,1,other,1979,1979,79885.0,16.0
+Ferrari,456,Ferrari 456,1,coupe,1997,1997,61999.0,1.0
+Morris,Minor,Morris Minor,1,sedan,1960,1960,18995.0,810.0
+Nissan,200SX,Nissan 200SX,1,coupe,1995,1995,2995.0,45.0
+Tesla,Roadster,Tesla Roadster,1,convertible,2008,2008,41995.0,526.0
+Buick,Somerset,Buick Somerset,1,coupe,1987,1987,2900.0,448.0
+Buick,Wildcat,Buick Wildcat,1,other,1965,1965,16890.0,460.0
+Toyota,Corona,Toyota Corona,1,sedan,1969,1969,20000.0,97.0
+Toyota,Crown,Toyota Crown,1,sedan,1979,1979,12988.0,62.0
+Toyota,Hiace,Toyota Hiace,1,van,1994,1994,12995.0,84.0
+Ford,Cortina,Ford Cortina,1,sedan,1967,1967,28950.0,76.0
+Mitsubishi,Mighty Max Pickup,Mitsubishi Mighty Max Pickup,1,truck,1994,1994,8991.0,63.0
+Mitsubishi,Pajero,Mitsubishi Pajero,1,suv,1992,1992,9900.0,95.0
+Mobility Ventures,MV-1,Mobility Ventures MV-1,1,minivan,2014,2014,19950.0,6.0
+Morris,Mini,Morris Mini,1,hatchback,1965,1965,48900.0,1.0
+Ford,Falcon Futura,Ford Falcon Futura,1,sedan,1962,1962,18900.0,113.0
+Ford,Elite,Ford Elite,1,coupe,1976,1976,9900.0,88.0
+Mercury,Topaz,Mercury Topaz,1,sedan,1993,1993,12659.0,618.0
+Ford,Model 48,Ford Model 48,1,other,1935,1935,39900.0,557.0
+Ford,Model 74/78,Ford Model 74/78,1,convertible,1937,1937,19995.0,187.0
+Ford,Probe,Ford Probe,1,hatchback,1990,1990,6499.0,4.0
+Ford,Granada,Ford Granada,1,sedan,1979,1979,2999.0,162.0
+GMC,R/V 2500 Series,GMC R/V 2500 Series,1,truck,1987,1987,22000.0,41.0
+Ford,Windstar Cargo,Ford Windstar Cargo,1,van,2000,2000,2840.0,2067.0
+Bentley,Brooklands R,Bentley Brooklands R,1,sedan,1998,1998,34900.0,371.0
+Bentley,S1,Bentley S1,1,other,1958,1958,29950.0,112.0
+Bentley,S2,Bentley S2,1,other,1962,1962,220950.0,134.0
+Bricklin,SV-1,Bricklin SV-1,1,coupe,1975,1975,19900.0,81.0
+Bentley,3.5 Litre,Bentley 3.5 Litre,1,other,1936,1936,79000.0,374.0
+Mercedes-Benz,350-Class,Mercedes-Benz 350-Class,1,sedan,1991,1991,10500.0,112.0
+GMC,R/V 3500 Series,GMC R/V 3500 Series,1,truck,1989,1989,4459.0,182.0
+GMC,S-15 Jimmy,GMC S-15 Jimmy,1,suv,1988,1988,9988.0,227.0
+Franklin,AT,Franklin AT,1,sedan,1925,1925,20000.0,586.0
+GMC,100,GMC 100,1,other,1959,1959,21495.0,861.0
+GMC,C/K 1000 Series,GMC C/K 1000 Series,1,truck,1963,1963,24900.0,156.0
+Mazda,Tribute Hybrid,Mazda Tribute Hybrid,1,suv,2009,2009,11777.0,1.0
+Mercedes-Benz,230E,Mercedes-Benz 230E,1,other,1985,1985,5999.0,192.0
+Mercedes-Benz,230SL,Mercedes-Benz 230SL,1,convertible,1964,1964,46900.0,146.0
+Toyota,Previa,Toyota Previa,1,van,1993,1993,2500.0,13.0
+BMW,3.0CSi,BMW 3.0CSi,1,coupe,1973,1973,49995.0,24.0
+Triumph,Stag,Triumph Stag,1,convertible,1973,1973,29500.0,131.0
+Triumph,TR3,Triumph TR3,1,convertible,1962,1962,24000.0,100.0
+Maserati,Mexico,Maserati Mexico,1,other,1967,1967,117450.0,478.0
+Maserati,Sebring,Maserati Sebring,1,coupe,1963,1963,299000.0,1267.0
+GMC,Sierra C/K 3500,GMC Sierra C/K 3500,1,truck,1995,1995,9995.0,77.0
+GMC,Sierra Classic 2500,GMC Sierra Classic 2500,1,truck,1999,1999,8995.0,9.0
+GMC,Syclone,GMC Syclone,1,truck,1991,1991,29000.0,424.0
+Honda,NSX,Honda NSX,1,coupe,1992,1992,53489.0,167.0
+Hudson,Terraplane,Hudson Terraplane,1,other,1936,1936,21995.0,707.0
+Humber,Super Snipe,Humber Super Snipe,1,sedan,1949,1949,99895.0,281.0
+Geo,Metro,Geo Metro,1,hatchback,1996,1996,1995.0,86.0
+Geo,Storm,Geo Storm,1,hatchback,1992,1992,4998.0,16.0
+Geo,Tracker,Geo Tracker,1,suv,1990,1990,3495.0,244.0
+Hillman,Minx,Hillman Minx,1,sedan,1948,1948,9495.0,281.0
+Hyundai,Tucson Fuel Cell,Hyundai Tucson Fuel Cell,1,suv,2017,2017,18480.0,12.0
+Lincoln,Premiere,Lincoln Premiere,1,coupe,1956,1956,25495.0,159.0
+Triumph,TR7,Triumph TR7,1,other,1980,1980,4999.0,1274.0
+Triumph,TR8,Triumph TR8,1,other,1980,1980,17900.0,98.0
+Audi,SQ8,Audi SQ8,1,suv,2020,2020,97991.0,30.0
+Audi,V8,Audi V8,1,sedan,1990,1990,7988.0,13.0
+Austin,Princess,Austin Princess,1,sedan,1961,1961,16495.0,271.0
+Audi,RS Q8,Audi RS Q8,1,suv,2020,2020,134950.0,24.0
+Jaguar,Mark V,Jaguar Mark V,1,coupe,1950,1950,199999.0,57.0
+International Harvester,Travelall,International Harvester Travelall,1,suv,1953,1953,44900.0,290.0
+Isuzu,Trooper II,Isuzu Trooper II,1,suv,1988,1988,9995.0,6.0
+Jensen,Interceptor,Jensen Interceptor,1,other,1967,1967,159000.0,316.0
+Kaiser,Manhattan,Kaiser Manhattan,1,other,1953,1953,12995.0,441.0
+Karma,Revero GT,Karma Revero GT,1,sedan,2020,2020,114990.0,81.0
+Jeep,Commando,Jeep Commando,1,other,1973,1973,24980.0,292.0
+Jeep,J-20,Jeep J-20,1,truck,1982,1982,15900.0,49.0
+Jaguar,Mark IX,Jaguar Mark IX,1,sedan,1960,1960,25900.0,86.0
+Koenigsegg,CCXR Trevita,Koenigsegg CCXR Trevita,1,coupe,2010,2010,2000000.0,44.0
+Lamborghini,Espada,Lamborghini Espada,1,coupe,1968,1968,250000.0,27.0
+Lamborghini,Jalpa,Lamborghini Jalpa,1,coupe,1988,1988,108995.0,354.0
+Lexus,LS Hybrid,Lexus LS Hybrid,1,sedan,2020,2020,87888.0,57.0
+Aston Martin,Volante,Aston Martin Volante,1,convertible,1988,1988,429000.0,631.0
+Volkswagen,Karmann Ghia,Volkswagen Karmann Ghia,1,coupe,1970,1970,13777.0,390.0
+Volkswagen,Type 3,Volkswagen Type 3,1,other,1972,1972,39195.0,217.0
+AMC,Rambler Classic,AMC Rambler Classic,1,sedan,1961,1961,4000.0,112.0
+Volvo,P1800,Volvo P1800,1,coupe,1973,1973,29900.0,137.0
+AMC,Concord,AMC Concord,1,sedan,1980,1980,13999.0,3.0
+AMC,Ambassador,AMC Ambassador,1,sedan,1967,1967,25900.0,30.0
+AM General,M151A2,AM General M151A2,1,suv,1968,1968,13995.0,810.0
+AM General,Humvee,AM General Humvee,1,suv,1991,1991,31998.0,8.0

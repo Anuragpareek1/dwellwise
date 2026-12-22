@@ -1,0 +1,25 @@
+{
+  "features": [
+    "age_years",
+    "mileage",
+    "mileage_per_year",
+    "segment_popularity",
+    "photo_count",
+    "share_dark",
+    "share_blurry",
+    "angle_coverage",
+    "photo_score",
+    "description_length",
+    "features_count",
+    "completeness_score",
+    "price_percentile",
+    "price_percentile_adj",
+    "price_vs_median_pct",
+    "month_listed",
+    "make_model",
+    "body_type",
+    "store_id",
+    "store_body"
+  ],
+  "sigma_log": 0.20013944043088738
+}
